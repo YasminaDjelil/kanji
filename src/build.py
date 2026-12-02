@@ -17,7 +17,7 @@ CH = re.compile(r'\{([^{}|]+)\|([^{}|]+)\}')
 
 A = read('kanji.json'); texts = read('texts.json'); sents = read('sentences.json')
 groups = A['groups']
-assert len(A['K']) == 1026 and len(texts) == len(groups)
+assert len(A['K']) == 1026 and len(texts) >= len(groups)
 gi = {k: i for i, (g, ks) in enumerate(groups) for k in ks}
 assert [x['k'] for x in A['K']] == [k for g, ks in groups for k in ks], 'kanji list and groups disagree'
 
@@ -32,7 +32,7 @@ def check(jp, limit, what):
                 assert c in gi, '%s: %s is not a school kanji' % (what, c)
                 assert limit is None or gi[c] <= limit, '%s: %s belongs to a later group' % (what, c)
 
-for i, t in enumerate(texts): check(t['jp'], i, 'text %d' % (i + 1))
+for i, t in enumerate(texts): check(t['jp'], t['g'], 'text %d' % (i + 1))
 S = []
 for s in sents:
     jp = re.sub(r'｜([^《｜]+)《([^》]+)》', r'{\1|\2}', s[0])
@@ -42,7 +42,7 @@ for s in sents:
 data = {
     'k': [[x['k'], x['g'], x['on'], x['kun'], x['m'], x['w'], x['st'], x.get('q', [])] for x in A['K']],
     'g': [[g, ''.join(ks)] for g, ks in groups],
-    't': [[t['title'], t['jp'], t['en'], t['w']] for t in texts],
+    't': [[t['title'], t['jp'], t['en'], t['w'], t['g']] for t in texts],
     's': S,
 }
 blob = json.dumps(data, ensure_ascii=False, separators=(',', ':'))

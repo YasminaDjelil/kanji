@@ -167,7 +167,7 @@ dl.about{margin:0;display:grid;gap:10px;font-size:14.5px} dl.about dt{font-weigh
 (function(){
 'use strict';
 var HOSTED=true, KEY='kanji-app-v1';
-var S={v:1,st:{},fu:'learn',theme:'',bk:0,g:1}, D, K, KI={}, GI={}, SN=[], TX=[];
+var rdMore=false, S={v:1,st:{},fu:'learn',theme:'',bk:0,g:1}, D, K, KI={}, GI={}, SN=[], TX=[];
 var main=document.getElementById('main'), root=document.documentElement, b=document.body;
 var tick=false, sel=null, lastK=null, Q=null, sq=[], sfocus='learn', NS='http://www.w3.org/2000/svg', timers=[];
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]});}
@@ -241,19 +241,21 @@ function missing(t){return t.k.filter(function(c){return !st(c)});}
 function vRead(){
   var ready=[], near=[], far=0;
   TX.forEach(function(t,i){var m=missing(t); if(!m.length) ready.push(i); else if(m.length<=4) near.push([i,m]); else far++;});
-  var h=readTabs('t')+'<p class="muted">Short everyday scenes to copy into your notebook: conversations, diary entries, notices, letters. A text opens once you have ticked every kanji in it, so nothing unknown ever appears.</p>';
+  near.sort(function(a,b){return a[1].length-b[1].length||a[0]-b[0]});
+  var h=readTabs('t')+'<p class="muted">Short everyday scenes to copy into your notebook. A text opens once you have ticked every kanji in it, so nothing unknown ever appears.</p>';
   h+='<h2>Ready to read · '+ready.length+'</h2>';
-  if(!ready.length) h+='<p class="note">Nothing yet. Tick the kanji of the first group in Grade 1 and the first text opens.</p>';
-  ready.slice().reverse().forEach(function(i){var t=TX[i]; h+='<a class="card tcard" href="#text/'+(i+1)+'"><div><b>'+esc(t.ti)+'</b> <span class="muted small">· Text '+(i+1)+' · Grade '+D.g[i][0]+'</span><div class="j" lang="ja">'+esc(plain(t.jp).slice(0,40))+'</div></div><span class="tg">Open</span></a>';});
-  if(near.length){h+='<h2>Nearly there</h2>'; near.slice(0,12).forEach(function(x){h+='<div class="card"><div class="row" style="justify-content:space-between"><span><b>'+esc(TX[x[0]].ti)+'</b> <span class="muted small">· Text '+(x[0]+1)+' · Grade '+D.g[x[0]][0]+'</span></span><span class="need"><span class="muted small">still needs</span>'+x[1].map(function(c){return tile(c,'sm')}).join('')+'</span></div></div>';});}
+  if(!ready.length) h+='<p class="note">Nothing yet. Tick the kanji of the first group in Grade 1 and the first texts open.</p>';
+  ready.slice().reverse().slice(0,rdMore?ready.length:30).forEach(function(i){var t=TX[i]; h+='<a class="card tcard" href="#text/'+(i+1)+'"><div><b>'+esc(t.ti)+'</b> <span class="muted small">· Grade '+D.g[t.g][0]+'</span><div class="j" lang="ja">'+esc(plain(t.jp).slice(0,40))+'</div></div><span class="tg">Open</span></a>';});
+  if(!rdMore&&ready.length>30) h+='<button class="tg" data-a="rdmore">Show all '+ready.length+'</button>';
+  if(near.length){h+='<h2>Nearly there</h2>'; near.slice(0,12).forEach(function(x){h+='<div class="card"><div class="row" style="justify-content:space-between"><span><b>'+esc(TX[x[0]].ti)+'</b> <span class="muted small">· Grade '+D.g[TX[x[0]].g][0]+'</span></span><span class="need"><span class="muted small">still needs</span>'+x[1].map(function(c){return tile(c,'sm')}).join('')+'</span></div></div>';});}
   if(far) h+='<p class="muted small">'+far+' more texts open up as you tick more kanji.</p>';
   main.innerHTML=h; window.scrollTo(0,0);
 }
 function vText(n){
   var t=TX[n-1]; if(!t||missing(t).length){location.hash='#read'; return;}
   var ready=[]; TX.forEach(function(x,i){if(!missing(x).length) ready.push(i+1)}); var p=ready.indexOf(n);
-  var h='<div class="nav2"><a class="tg" href="#read">← Texts</a><span class="row">'+(p>0?'<a class="tg" href="#text/'+ready[p-1]+'">← Text '+ready[p-1]+'</a>':'')+(p<ready.length-1?'<a class="tg" href="#text/'+ready[p+1]+'">Text '+ready[p+1]+' →</a>':'')+'</span></div>';
-  h+='<div><h1>'+esc(t.ti)+'</h1><p class="muted small">Text '+n+' · Grade '+D.g[n-1][0]+'</p></div>'+fuSeg();
+  var h='<div class="nav2"><a class="tg" href="#read">← Texts</a><span class="row">'+(p>0?'<a class="tg" href="#text/'+ready[p-1]+'">← Previous</a>':'')+(p<ready.length-1?'<a class="tg" href="#text/'+ready[p+1]+'">Next →</a>':'')+'</span></div>';
+  h+='<div><h1>'+esc(t.ti)+'</h1><p class="muted small">Grade '+D.g[t.g][0]+'</p></div>'+fuSeg();
   h+='<section class="card"><p class="txt" lang="ja">'+jp(t.jp).replace(/」「/g,'」<br>「').replace(/。「/g,'。<br>「').replace(/」(?=[^<と「」、。])/g,'」<br>')+'</p></section>';
   h+='<p class="muted small">Copy it out by hand, then read it aloud. Cover the furigana once the readings come easily.</p>';
   h+='<section class="card"><button class="rev" data-a="rev">Show the English</button><span hidden>'+esc(t.en)+'</span></section>';
@@ -372,7 +374,7 @@ function vMore(){
   var t=counts(0), h='<h1>More</h1>';
   h+='<section class="card" style="display:flex;flex-direction:column;gap:12px"><h3>Furigana in texts and sentences</h3>'+fuSeg()+'<h3>Appearance</h3><div class="seg" style="align-self:flex-start">'+[['','Automatic'],['light','Light'],['dark','Dark']].map(function(a){return '<button data-a="theme" data-v="'+a[0]+'"'+(S.theme===a[0]?' class="on"':'')+'>'+a[1]+'</button>'}).join('')+'</div></section>';
   h+='<section class="card" style="display:flex;flex-direction:column;gap:10px"><h3>Backup</h3><p class="muted small">'+(HOSTED?'Your ticks are kept in this browser on this device only.':'This is the single-file version: your ticks last only until you close the page, so save a backup before you leave.')+' A backup is one small file you can restore here or on another device.'+(S.bk?' Last backup: '+new Date(S.bk).toLocaleDateString()+'.':'')+'</p><div class="row"><button class="tg pri" data-a="backup">Save a backup</button><label class="tg">Restore from a file<input type="file" id="rfile" accept=".json,application/json" hidden></label></div><p class="muted small">'+t.k+' known · '+t.l+' learning</p><div><button class="rev" data-a="reset">Clear all my ticks</button></div></section>';
-  h+='<section class="card"><h3>About</h3><dl class="about" style="margin-top:8px"><div><dt>What this is</dt><dd>The 1,026 kanji taught in Japanese primary school, in the grades they are taught in. A checklist you tick yourself, with words, texts to copy out, quizzes and practice sheets. No points, no streaks, nothing locked.</dd></div><div><dt>Kanji, readings, meanings and words</dt><dd>From KANJIDIC2 and JMdict, the property of the Electronic Dictionary Research and Development Group, used under the <a href="https://www.edrdg.org/edrdg/licence.html" rel="noopener">Group\'s licence</a> (CC BY-SA 4.0).</dd></div><div><dt>Stroke order</dt><dd>From <a href="https://kanjivg.tagaini.net/" rel="noopener">KanjiVG</a>, © Ulrich Apel, CC BY-SA 3.0.</dd></div><div><dt>Sentences</dt><dd>From the <a href="https://tatoeba.org/" rel="noopener">Tatoeba</a> project, CC BY 2.0 FR. Each one shows its number and contributors.</dd></div><div><dt>Texts and the app</dt><dd>The 128 short texts, the order of the kanji within each grade and the app itself were made with an AI assistant. Each text is a small everyday scene: a conversation, a diary entry, a notice, a letter. No teacher has checked them, so treat them as practice material.</dd></div></dl></section>';
+  h+='<section class="card"><h3>About</h3><dl class="about" style="margin-top:8px"><div><dt>What this is</dt><dd>The 1,026 kanji taught in Japanese primary school, in the grades they are taught in. A checklist you tick yourself, with words, texts to copy out, quizzes and practice sheets. No points, no streaks, nothing locked.</dd></div><div><dt>Kanji, readings, meanings and words</dt><dd>From KANJIDIC2 and JMdict, the property of the Electronic Dictionary Research and Development Group, used under the <a href="https://www.edrdg.org/edrdg/licence.html" rel="noopener">Group\'s licence</a> (CC BY-SA 4.0).</dd></div><div><dt>Stroke order</dt><dd>From <a href="https://kanjivg.tagaini.net/" rel="noopener">KanjiVG</a>, © Ulrich Apel, CC BY-SA 3.0.</dd></div><div><dt>Sentences</dt><dd>From the <a href="https://tatoeba.org/" rel="noopener">Tatoeba</a> project, CC BY 2.0 FR. Each one shows its number and contributors.</dd></div><div><dt>Texts and the app</dt><dd>The 348 short texts, the order of the kanji within each grade and the app itself were made with an AI assistant. Each text is a small everyday scene: a conversation, a diary entry, a notice, a letter. No teacher has checked them, so treat them as practice material.</dd></div></dl></section>';
   main.innerHTML=h; window.scrollTo(0,0);
   var rf=document.getElementById('rfile'); rf.addEventListener('change',function(){ if(rf.files[0]) restoreFrom(rf.files[0]); });
 }
@@ -404,6 +406,7 @@ main.addEventListener('click',function(e){
   else if(a==='selgrp'){D.g[+v][1].split('').forEach(function(c){sel[c]=1}); keep(vKanji);}
   else if(a==='grpst'){var s=+t.getAttribute('data-s'); D.g[+v][1].split('').forEach(function(c){S.st[c]=s}); save(); keep(vKanji);}
   else if(a==='selprint'){printSheet(K.map(function(x){return x[0]}).filter(function(c){return sel[c]}),'');}
+  else if(a==='rdmore'){rdMore=true; vRead();}
   else if(a==='sheetgrp'){var G=D.g[+v], n=0; for(var i=0;i<=+v;i++) if(D.g[i][0]===G[0]) n++; printSheet(G[1].split(''),'Grade '+G[0]+', group '+n);}
   else if(a==='sheetlearn'){printSheet(K.map(function(x){return x[0]}).filter(function(c){return st(c)===1}),'kanji I’m learning');}
   else if(a==='sheetone'){printSheet([k],'');}
@@ -428,7 +431,7 @@ main.addEventListener('click',function(e){
 });
 function start(d){
   D=d; K=D.k; K.forEach(function(a,i){KI[a[0]]=i}); D.g.forEach(function(G,i){G[1].split('').forEach(function(c){GI[c]=i})});
-  SN=D.s.map(function(s){return {k:kOf(s[0])}}); TX=D.t.map(function(t){return {ti:t[0],jp:t[1],en:t[2],w:t[3],k:kOf(t[1])}});
+  SN=D.s.map(function(s){return {k:kOf(s[0])}}); TX=D.t.map(function(t){return {ti:t[0],jp:t[1],en:t[2],w:t[3],g:t[4],k:kOf(t[1])}});
   load(); applyTheme(); route(); window.addEventListener('hashchange',route);
 }
 var emb=document.getElementById('data');

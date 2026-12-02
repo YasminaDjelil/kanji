@@ -51,7 +51,7 @@ def lookup(w, r, after, lemma):
     return False
 lines = [l.rstrip('\n') for l in open('texts.txt', encoding='utf-8') if l.strip() and not l.startswith('#')]
 assert len(lines) % 4 == 0, len(lines)
-out, errs, warn, nogloss = {}, [], [], []
+out, errs, warn, nogloss = [], [], [], []
 CH = re.compile(r'\{([^{}|]+)\|([^{}|]+)\}')
 for i in range(0, len(lines), 4):
     key, title, jp, en = lines[i:i + 4]
@@ -90,9 +90,11 @@ for i in range(0, len(lines), 4):
         a, b = st(mine), st(fu); p = 0
         while p < min(len(a), len(b)) and a[p] == b[p]: p += 1
         warn.append('%s: tokenizer reads differently near: mine …%s / it …%s' % (key, a[max(0, p - 4):p + 8], b[max(0, p - 4):p + 8]))
-    out[key] = {'g': g, 'title': title, 'jp': jp, 'en': en, 'need': ''.join(sorted(used, key=lambda c: gi[c])), 'w': words}
-missing = [ks[0] for g, ks in groups if ks[0] not in out and not any(e.startswith(ks[0] + ':') for e in errs)]
+    out.append({'g': g, 'title': title, 'jp': jp, 'en': en, 'need': ''.join(sorted(used, key=lambda c: gi.get(c, 9999))), 'w': words})
+have = {groups[o['g']][1][0] for o in out}
+missing = [ks[0] for g, ks in groups if ks[0] not in have and not any(e.startswith(ks[0] + ':') for e in errs)]
 print('\n'.join(errs)); print('--- warnings'); print('\n'.join(warn)); print('--- no gloss:', ' '.join(nogloss)); print('missing groups:', missing)
 if errs or missing: sys.exit(1)
-json.dump([out[ks[0]] for g, ks in groups], open('texts.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+out.sort(key=lambda o: o['g'])
+json.dump(out, open('texts.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('OK', len(out), 'texts')

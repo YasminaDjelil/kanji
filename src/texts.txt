@@ -511,3 +511,886 @@ Today our group made a song. I am in charge of the lyrics. We pushed our desks t
 Silk
 {絹|きぬ}は{蚕|かいこ}の{糸|いと}から{作|つく}ります。{昔|むかし}、この{村|むら}では{多|おお}くの{家|いえ}が{蚕|かいこ}を{飼|か}っていました。{穀物|こくもつ}を{育|そだ}てるより{収入|しゅうにゅう}が{多|おお}かったからです。{今|いま}は{博物館|はくぶつかん}で、{絹|きぬ}の{作り方|つくりかた}を{見|み}ることができます。{祭|まつ}りの{日|ひ}には{尺八|しゃくはち}の{演奏|えんそう}もあります。
 Silk is made from the thread of silkworms. Long ago, many households in this village kept silkworms. That was because it brought in more income than growing grain. Today you can see how silk is made at the museum. On festival days there is also a shakuhachi flute performance.
+# More texts for the same groups (a key may appear several times).
+日
+The first day of the year
+{一年|いちねん}のはじめの{日|ひ}です。{大人|おとな}が{十人|じゅうにん}あつまりました。{二人|ふたり}は{日本人|にほんじん}ではありません。みんなでおいしいものをたべます。
+It is the first day of the year. Ten adults have gathered. Two of them are not Japanese. Everyone eats good food together.
+日
+A visitor with books
+{一人|ひとり}の{日本人|にほんじん}がきました。{二年|にねん}ここにいます。{大|おお}きいかばんに{本|ほん}が{十二|じゅうに}さつあります。{本|ほん}をよくよむ{人|ひと}です。
+A Japanese person came. They will be here for two years. In their big bag there are twelve books. They are someone who reads a lot.
+中
+My birthday
+きょうは{五月|ごがつ}{三日|みっか}です。わたしが{生|う}まれた{日|ひ}です。{大|おお}きいケーキが{出|で}ました。{上|うえ}にいちごが{五|いつ}つあります。{三人|さんにん}でたべました。
+Today is the third of May. It is the day I was born. A big cake was brought out. There are five strawberries on top. The three of us ate it.
+中
+The first sunrise
+{一月|いちがつ}です。{日|ひ}が{出|で}るまえに、そとに{出|で}ました。{三人|さんにん}でやまの{上|うえ}から{日|ひ}の{出|で}を{見|み}ます。{一年|いちねん}に{一|いち}どの{大|おお}きい{日|ひ}です。
+It is January. We went outside before the sun came up. The three of us watch the sunrise from the top of the hill. It is a big day that comes once a year.
+四
+Arm wrestling
+{学生|がくせい}が{九人|きゅうにん}います。{二人|ふたり}が{立|た}って、{手|て}を{出|だ}します。{力|ちから}をくらべます。{大|おお}きい{人|ひと}が{力|ちから}を{入|い}れました。{見|み}ている{人|ひと}も{手|て}に{力|ちから}が{入|はい}ります。
+There are nine students. Two stand up and put out their hands. They compare their strength. The big one pushed hard. The people watching tense their hands too.
+四
+Entrance day
+{四月|しがつ}{九日|ここのか}は{入学|にゅうがく}の{日|ひ}です。{一年生|いちねんせい}が{大学|だいがく}の{中|なか}に{入|はい}ります。みんな{立|た}って、{上|うえ}の{学年|がくねん}の{人|ひと}のはなしをききます。お{金|かね}のはなしも{出|で}ました。
+The ninth of April is entrance day. The first-year students go into the university. Everyone stands and listens to the older students speak. Money came up too.
+円
+Buying sweets
+{子|こ}どもが{二人|ふたり}、みせに{入|はい}りました。あめは{一|ひと}つ{十円|じゅうえん}です。{六|むっ}つかって、{六十円|ろくじゅうえん}{出|だ}しました。{目|め}の{下|した}にほくろのある{人|ひと}が、「{気|き}をつけてね。」といいました。
+Two children went into a shop. Sweets are ten yen each. They bought six and paid sixty yen. A person with a mole under their eye said, "Take care."
+円
+Planting rice
+{六月|ろくがつ}{八日|ようか}、{子|こ}どもたちが{田|た}んぼに{入|はい}りました。{下|した}を{見|み}て、{手|て}でなえをうえます。{気|き}もちのいい{日|ひ}です。{目|め}の{下|した}までどろがつきました。
+On the eighth of June the children went into the rice field. Looking down, they plant the seedlings by hand. It is a pleasant day. They got mud right up to under their eyes.
+小
+New Year at the shrine
+{正月|しょうがつ}に{山|やま}の{上|うえ}のじんじゃにいきました。{女|おんな}の{人|ひと}が{百人|ひゃくにん}ぐらいいました。{小|ちい}さい{子|こ}が{先|さき}に{入|はい}ります。かみに{名|な}まえをかいて、{一年|いちねん}のねがいをします。
+At New Year I went to the shrine on top of the hill. There were about a hundred women. The small children go in first. You write your name on paper and make a wish for the year.
+小
+Tanabata wishes
+{七月|しちがつ}{七日|なのか}はたなばたです。{小学生|しょうがくせい}がかみに{名|な}まえとねがいをかきます。{女|おんな}の{子|こ}は「{百|ひゃく}てんをとりたい。」とかきました。{先生|せんせい}のねがいは「{山|やま}のぼり」です。{正|ただ}しくかけましたか。
+The seventh of July is Tanabata. The primary school children write their names and wishes on paper. A girl wrote, "I want to get full marks." The teacher's wish is "mountain climbing". Did you write it correctly?
+川
+My village
+わたしの{村|むら}は{山|やま}の{中|なか}にあります。{人口|じんこう}は{千人|せんにん}です。{村|むら}に{小|ちい}さい{川|かわ}があって、{水|みず}がきれいです。{男|おとこ}の{子|こ}は{川|かわ}に{入|はい}ってあそびます。{町|まち}までバスで{一|いち}じかんです。
+My village is in the mountains. The population is a thousand. There is a small river in the village and the water is clean. The boys go into the river and play. It is an hour by bus to the town.
+川
+A thirsty walker
+{町|まち}の{入口|いりぐち}に{男|おとこ}の{人|ひと}が{立|た}っています。「{水|みず}を{一本|いっぽん}ください。{百円|ひゃくえん}{出|だ}します。」といいました。{村|むら}から{三千|さんぜん}メートルあるいたそうです。わたしは{水|みず}を{二本|にほん}あげました。
+A man is standing at the entrance to the town. "One bottle of water, please. I'll pay a hundred yen," he said. Apparently he walked three thousand metres from the village. I gave him two bottles of water.
+校
+Early at school
+あさ{早|はや}く{学校|がっこう}にいきます。{車|くるま}は{一|いち}だいもありません。{空|そら}がきれいです。{学校|がっこう}の{大|おお}きい{木|き}の{下|した}に{石|いし}があります。そこに{足|あし}をのせて、くつをはきます。{土|つち}のにおいがします。
+I go to school early in the morning. There is not a single car. The sky is beautiful. Under the big tree at school there is a stone. I put my foot on it and put on my shoes. It smells of earth.
+校
+The wooden car
+{男|おとこ}の{子|こ}が{木|き}で{小|ちい}さい{車|くるま}をつくりました。{石|いし}の{上|うえ}をはしらせます。{足|あし}で{土|つち}の{山|やま}をつくって、{車|くるま}を{上|うえ}から{下|した}へおとします。{早|はや}い！{空|そら}までとびそうです。
+A boy made a small car out of wood. He runs it over the stones. He makes a hill of earth with his feet and drops the car from the top to the bottom. So fast! It looks as if it could fly to the sky.
+白
+Fireworks
+なつの{花火|はなび}を{見|み}ました。{大|おお}きい{音|おと}がして、{空|そら}に{赤|あか}や{青|あお}の{花|はな}がさきます。{白|しろ}い{火|ひ}が{川|かわ}の{上|うえ}におちます。{天気|てんき}がよくて、よく{見|み}えました。
+I watched the summer fireworks. There is a loud bang, and red and blue flowers bloom in the sky. White fire falls over the river. The weather was good, so I could see well.
+白
+Writing practice
+{先生|せんせい}が{白|しろ}いかみに{大|おお}きい{字|じ}をかきます。{赤|あか}いペンで{正|ただ}しい{字|じ}をおしえます。「{天|てん}」は{上|うえ}の{一|いち}がながいです。「{火|ひ}」と「{花|はな}」も{学|まな}びました。{青|あお}い{空|そら}の{下|した}で、{字|じ}を{百|ひゃく}かいかきます。
+The teacher writes big characters on white paper. She shows the correct characters with a red pen. In 天 the top line is the long one. We also learned 火 and 花. Under the blue sky, I write the characters a hundred times.
+竹
+A walk in the forest
+{休|やす}みの{日|ひ}に{森|もり}をあるきました。{右|みぎ}に{竹|たけ}の{林|はやし}、{左|ひだり}に{小|ちい}さい{川|かわ}があります。{竹|たけ}の{下|した}で{休|やす}みました。{水|みず}の{玉|たま}が{花|はな}の{上|うえ}でひかっています。
+On my day off I walked in the forest. On the right is a bamboo grove, on the left a small river. I rested under the bamboo. Drops of water are shining on the flowers.
+竹
+The king in the forest
+むかし、{森|もり}の{中|なか}に{王|おう}さまがいました。{右手|みぎて}に{赤|あか}い{玉|たま}、{左手|ひだりて}に{青|あお}い{玉|たま}をもっています。{王|おう}さまは{一日|いちにち}も{休|やす}みません。{竹林|ちくりん}の{音|おと}をきくのがすきです。
+Long ago there was a king in the forest. He holds a red ball in his right hand and a blue ball in his left. The king never takes a single day off. He likes listening to the sound of the bamboo grove.
+夕
+Evening rain
+{夕|ゆう}がた、{雨|あめ}がふりました。{犬|いぬ}は{耳|みみ}を{立|た}てて、{音|おと}をきいています。{草|くさ}の{中|なか}で{虫|むし}がないています。{雨|あめ}がやんで、{夕日|ゆうひ}が{出|で}ました。
+In the evening it rained. The dog pricks up its ears and listens to the sound. Insects are singing in the grass. The rain stopped and the evening sun came out.
+夕
+Shells on the beach
+{子|こ}どもと{犬|いぬ}がうみにいきました。{白|しろ}い{貝|かい}を{七|なな}つひろいました。{糸|いと}をとおして、くびかざりにします。{貝|かい}を{耳|みみ}にあてると、うみの{音|おと}がします。{草|くさ}の{上|うえ}で{休|やす}んで、{夕|ゆう}がたかえりました。
+The child and the dog went to the sea. They picked up seven white shells. They thread them to make a necklace. Hold a shell to your ear and you hear the sea. They rested on the grass and went home in the evening.
+国
+My company
+わたしの{会社|かいしゃ}は{大|おお}きいです。{社長|しゃちょう}は{女|おんな}の{人|ひと}で、いろいろな{国|くに}に{行|い}きます。{同|おな}じ{時|とき}に{入社|にゅうしゃ}した{人|ひと}が{三人|さんにん}います。{長|なが}い{会|かい}ぎの{日|ひ}は、{九時|くじ}まで{会社|かいしゃ}にいます。
+My company is big. The president is a woman, and she travels to many countries. Three people joined at the same time as me. On days with long meetings I stay at the company until nine.
+分
+Meeting on time
+{三時|さんじ}に{市|し}やくしょの{前|まえ}で{会|あ}います。{十分|じゅっぷん}{前|まえ}につきました。{時間|じかん}に{間|ま}に{合|あ}いました。{後|あと}で{東|ひがし}の{地下|ちか}のみせに{行|い}きます。{二人|ふたり}で{五千円|ごせんえん}ずつ{出|だ}します。
+We are meeting at three in front of the city hall. I arrived ten minutes early. I made it in time. Afterwards we will go to a shop in the basement on the east side. The two of us will pay five thousand yen each.
+内
+New rice
+{今年|ことし}の{新米|しんまい}がとどきました。{今回|こんかい}は{高|たか}い{山|やま}の{村|むら}の{米|こめ}です。たき{方|かた}は{本|ほん}で{学|まな}びました。{市場|いちば}でかったやさいといっしょにたべます。{一口|ひとくち}たべて、「{高|たか}いけど、おいしい！」と{大|おお}きいこえが{出|で}ました。
+This year's new rice has arrived. This time it is rice from a village high in the mountains. I learned how to cook it from a book. I eat it with vegetables bought at the market. After one mouthful I said out loud, "Expensive, but delicious!"
+明
+A day in Tokyo
+{明日|あした}、{東京|とうきょう}に{行|い}きます。{大|おお}きい{通|とお}りをあるいて、{本当|ほんとう}の{東京|とうきょう}を{見|み}たいです。{外|そと}で{体|からだ}をうごかすのは{体|からだ}にいいと{言|い}います。{一日中|いちにちじゅう}あるくつもりです。{明|あか}るい{時間|じかん}にかえります。
+Tomorrow I am going to Tokyo. I want to walk the big streets and see the real Tokyo. They say moving your body outdoors is good for you. I plan to walk all day. I will go home while it is still light.
+首
+A day in the hills
+{休|やす}みの{日|ひ}に{野山|のやま}をあるきました。{首|くび}にタオルをまいて、{水|みず}を{用|よう}いしました。{日|ひ}が{強|つよ}くて、あつかったです。{作|つく}ったおにぎりを{木|き}の{下|した}でたべました。「また{来|き}たい。」と{思|おも}いました。
+On my day off I walked in the hills and fields. I wrapped a towel round my neck and got water ready. The sun was strong and it was hot. I ate the rice balls I had made under a tree. "I want to come again," I thought.
+家
+A warm day
+{午後|ごご}、{北|きた}の{町|まち}のおばあさんの{家|いえ}に{行|い}きました。{人|ひと}が{多|おお}くて、{話|はなし}がはずみます。{数|かぞ}えられないほど{多|おお}くの{話|はなし}をしました。よる、{日記|にっき}に「{心|こころ}があたたかい{一日|いちにち}。」とかきました。
+In the afternoon I went to my grandmother's house in the northern town. There were many people and the talk was lively. We talked about more things than I could count. At night I wrote in my diary, "A day that warmed my heart."
+点
+School life
+{先生|せんせい}は{元気|げんき}な{人|ひと}で、{書|か}き{方|かた}を{教|おし}えます。テストは{百点|ひゃくてん}でした。{学校|がっこう}の{近|ちか}くに{交通|こうつう}の{多|おお}い{通|とお}りがあります。{野原|のはら}であそぶ{時間|じかん}もあります。{学校|がっこう}の{生活|せいかつ}はたのしいです。
+The teacher is a lively person and teaches us how to write. I got full marks on the test. Near the school there is a street with a lot of traffic. There is also time to play in the field. School life is fun.
+考
+Moving to the sea
+{海|うみ}の{近|ちか}くに{引|ひ}っこしました。{家|いえ}の{前|まえ}の{道|みち}をまっすぐ{行|い}くと{海|うみ}です。{知|し}らない{町|まち}ですが、{画家|がか}の{人|ひと}が{多|おお}いそうです。{道|みち}でえを{売|う}っています。ここでの{生活|せいかつ}をゆっくり{考|かんが}えます。
+I moved near the sea. Go straight along the road in front of the house and you reach the sea. It is a town I don't know, but apparently many painters live here. They sell pictures in the street. I will take my time thinking about life here.
+半
+A working morning
+{朝|あさ}{六時半|ろくじはん}に{時計|とけい}がなります。{電車|でんしゃ}で{西|にし}へ{三十分|さんじゅっぷん}{行|い}くと、{会社|かいしゃ}です。{広|ひろ}いへやにパソコンが{二十台|にじゅうだい}あります。きのうこわれた{電話|でんわ}を{直|なお}して、{今日|きょう}の{計画|けいかく}を{立|た}てます。
+At half past six in the morning the clock rings. Thirty minutes west by train and I am at the company. In the wide room there are twenty computers. I fix the phone that broke yesterday and make today's plan.
+少
+The small diner
+{工場|こうじょう}の{近|ちか}くに{小|ちい}さい{食|しょく}どうがあります。「{何|なに}を{食|た}べますか。」と{日本語|にほんご}で{聞|き}かれました。{少|すこ}し{考|かんが}えて、「さかなをください。」と{言|い}いました。みせの{人|ひと}は{大切|たいせつ}に{一|ひと}つ{一|ひと}つ{作|つく}ります。{足|あし}を{止|と}めて{入|はい}ってよかったです。
+Near the factory there is a small diner. "What will you have?" I was asked in Japanese. I thought a little and said, "Fish, please." The owner makes each dish with care. I am glad I stopped and went in.
+南
+The new shop
+{南口|みなみぐち}の{前|まえ}に{新|あたら}しい{店|みせ}ができました。{店|みせ}の{人|ひと}は{大|おお}きい{声|こえ}で「いらっしゃい！」と{言|い}います。{音楽|おんがく}も{楽|たの}しいです。{二番線|にばんせん}の{電車|でんしゃ}にのる{前|まえ}に、{本|ほん}をえらびました。{計算|けいさん}が{合|あ}わなくて、{店|みせ}の{人|ひと}とわらいました。
+A new shop has opened in front of the south exit. The shopkeeper calls "Welcome!" in a loud voice. The music is fun too. Before getting on the train at platform two, I chose a book. The sum didn't add up, and the shopkeeper and I laughed.
+親
+Evening at home
+{毎日|まいにち}、{夜|よる}{七時|しちじ}に{家|いえ}に{帰|かえ}ります。{門|もん}の{前|まえ}で{子|こ}どもが{手|て}をふります。{親子|おやこ}でカレーを{作|つく}ります。{子|こ}どもの{聞|き}くことに{答|こた}えるのは{頭|あたま}のたいそうです。にんじんをほしの{形|かたち}に{切|き}りました。
+Every day I get home at seven in the evening. My child waves in front of the gate. Parent and child make curry together. Answering a child's questions is exercise for the brain. We cut the carrots into star shapes.
+谷
+The old town
+{古|ふる}い{町|まち}の{細|ほそ}い{道|みち}をあるきました。{地図|ちず}を{見|み}て、{谷|たに}の{近|ちか}くの{店|みせ}に{行|い}きます。{古|ふる}い{歌|うた}の{本|ほん}と{理科|りか}の{図|ず}かんを{買|か}いました。{夕日|ゆうひ}の{光|ひかり}で{町|まち}が{赤|あか}く{見|み}えました。
+I walked the narrow streets of the old town. Looking at the map, I go to a shop near the valley. I bought a book of old songs and an illustrated science book. In the light of the evening sun the town looked red.
+週
+A windy weekend
+{週|しゅう}まつ、{母|はは}と{川|かわ}まで{歩|ある}きました。{風|かぜ}が{強|つよ}くて、{母|はは}のぼうしがとびました。{丸|まる}い{石|いし}の{上|うえ}におちました。{帰|かえ}ってから、{室内|しつない}で{紙|かみ}に{太|ふと}い{線|せん}でえをかきました。
+At the weekend I walked to the river with my mother. The wind was strong and my mother's hat flew off. It landed on a round stone. After we got home, I drew a picture indoors on paper with thick lines.
+黒
+Spring in the park
+{春|はる}になりました。{友|とも}だちと{公園|こうえん}を{走|はし}ります。{花|はな}の{色|いろ}がきれいです。{黒|くろ}い{犬|いぬ}もいっしょに{走|はし}ります。つかれたら、{木|き}の{下|した}で{本|ほん}を{読|よ}みます。{夕|ゆう}がた、{家|いえ}の{戸|と}をあけると、いいにおいがしました。
+Spring has come. I run in the park with a friend. The colours of the flowers are lovely. A black dog runs with us too. When we get tired, we read under a tree. In the evening, when I opened the door at home, something smelled good.
+秋
+Summer and autumn with my father
+{夏|なつ}は{父|ちち}と{船|ふね}にのって、{海|うみ}に{出|で}ます。{岩|いわ}の{上|うえ}に{白|しろ}い{羽|はね}のとりがいます。{秋|あき}は{馬|うま}にのりに{行|い}きます。{馬|うま}の{顔|かお}は{長|なが}くて、{目|め}がやさしいです。{父|ちち}の{顔|かお}も{明|あか}るくなります。
+In summer I go out to sea on a boat with my father. On the rocks there are birds with white feathers. In autumn we go horse riding. A horse's face is long and its eyes are gentle. My father's face brightens too.
+角
+The distant temple
+{日曜日|にちようび}に{遠|とお}くの{寺|てら}に{行|い}きました。{角|かど}を{右|みぎ}にまがると、{池|いけ}があります。{池|いけ}の{絵|え}をかいている{人|ひと}がいました。{夜|よる}は{星|ほし}がたくさん{見|み}えます。{光|ひかり}の{弱|よわ}い{星|ほし}もきれいでした。
+On Sunday I went to a temple far away. Turn right at the corner and there is a pond. Someone was painting a picture of the pond. At night you can see many stars. Even the faint stars were beautiful.
+肉
+Winter in the village
+{冬|ふゆ}、{雪|ゆき}の{里|さと}に{行|い}きました。{今日|きょう}は{晴|は}れて、{鳥|とり}の{声|こえ}が{聞|き}こえます。{昼|ひる}ごはんは{肉|にく}のなべです。{食後|しょくご}にあたたかいお{茶|ちゃ}をのみました。{外|そと}の{雪|ゆき}が{光|ひか}っています。
+In winter I went to a snowy village. Today it is sunny and I can hear the birds. Lunch is a meat hotpot. After the meal I drank warm tea. The snow outside is shining.
+弟
+Two brothers
+{兄|あに}は{魚|さかな}がすきで、{弟|おとうと}は{牛肉|ぎゅうにく}がすきです。{兄|あに}のかみの{毛|け}は{黒|くろ}くて、{弟|おとうと}は{茶色|ちゃいろ}です。{空|そら}に{黄色|きいろ}い{雲|くも}が{出|で}て、かみなりが{鳴|な}りました。{二人|ふたり}は{走|はし}って{家|いえ}に{帰|かえ}りました。
+The older brother likes fish and the younger likes beef. The older brother's hair is black and the younger's is brown. Yellow clouds appeared in the sky and thunder rumbled. The two ran home.
+矢
+Two sisters
+{姉|あね}は{二十才|にじゅっさい}で、{弓|ゆみ}と{矢|や}をならっています。{妹|いもうと}は{九才|きゅうさい}で、{汽車|きしゃ}の{絵|え}をかくのがすきです。{夏|なつ}は{二人|ふたり}で{麦茶|むぎちゃ}をのみます。{古|ふる}い{刀|かたな}のえいがを{見|み}て、{姉|あね}は「かっこいい！」と{言|い}いました。
+The older sister is twenty and is learning archery. The younger sister is nine and likes drawing steam trains. In summer the two drink barley tea together. Watching a film about old swords, the older sister said, "So cool!"
+# Batch 3: 40 texts with Grade 1 kanji only, 40 with Grade 2 kanji in four steps.
+夕
+The dog and the rain
+{雨|あめ}の{日|ひ}、{犬|いぬ}はそとに{出|で}たくありません。{耳|みみ}を{下|さ}げて、{小|ちい}さくなっています。わたしは{赤|あか}いかさを{手|て}にもって、「{出|で}かけよう。」といいました。{犬|いぬ}は{目|め}をとじました。{雨|あめ}の{音|おと}が{大|おお}きくなりました。きょうはうちにいることにしました。
+On rainy days the dog doesn't want to go out. He lowers his ears and makes himself small. I took the red umbrella in my hand and said, "Let's go out." The dog closed his eyes. The sound of the rain grew louder. We decided to stay home today.
+夕
+Counting my money
+さいふの{中|なか}を{見|み}ました。{千円|せんえん}が{二|に}まい、{百円玉|ひゃくえんだま}が{六|むっ}つ、{十円玉|じゅうえんだま}が{八|やっ}つあります。{二千六百八十円|にせんろっぴゃくはちじゅうえん}です。{本|ほん}は{三千円|さんぜんえん}です。お{金|かね}が{足|た}りません。{月|げつ}まつまでまちます。
+I looked inside my wallet. There are two thousand-yen notes, six hundred-yen coins and eight ten-yen coins. That is 2,680 yen. The book is 3,000 yen. I don't have enough money. I will wait until the end of the month.
+夕
+The big tree
+{学校|がっこう}に{大|おお}きい{木|き}が{一本|いっぽん}あります。{百年|ひゃくねん}まえからここに{立|た}っています。はるには{白|しろ}い{花|はな}がさいて、なつには{青|あお}いはがしげります。{子|こ}どもたちは{木|き}の{下|した}で{休|やす}みます。{先生|せんせい}も{木|き}を{見上|みあ}げて、「{大|おお}きいね。」といいます。
+There is one big tree at the school. It has stood here for a hundred years. In spring white flowers bloom, and in summer green leaves grow thick. The children rest under the tree. The teacher looks up at it too and says, "It's big, isn't it?"
+夕
+Asking the way
+{町|まち}の{入口|いりぐち}に{立|た}ちました。{右|みぎ}にいくと{山|やま}、{左|ひだり}にいくと{川|かわ}です。{男|おとこ}の{人|ひと}に「{学校|がっこう}はどこですか。」とききました。「{左|ひだり}です。{白|しろ}い{石|いし}のはしを{足|あし}でわたって、{竹林|ちくりん}の{先|さき}です。」{男|おとこ}の{人|ひと}は{正|ただ}しかったです。
+I stood at the entrance to the town. To the right is the mountain, to the left the river. I asked a man, "Where is the school?" "To the left. Cross the white stone bridge on foot; it is beyond the bamboo grove." The man was right.
+夕
+Insects in the grass
+{草|くさ}の{中|なか}に{虫|むし}がたくさんいます。{子|こ}どもは{虫|むし}がすきです。{目|め}を{大|おお}きくして、{一|いっ}ぴき{一|いっ}ぴき{見|み}ます。{赤|あか}い{虫|むし}、{青|あお}い{虫|むし}、{白|しろ}い{虫|むし}。{手|て}の{上|うえ}にのせると、{虫|むし}は{空|そら}へとんでいきました。「またね。」と{子|こ}どもは{手|て}をふりました。
+There are lots of insects in the grass. The child likes insects. With wide eyes, he looks at them one by one. Red ones, blue ones, white ones. When he put one on his hand, it flew off into the sky. "See you," said the child, and waved.
+夕
+The new teacher's name
+あたらしい{先生|せんせい}が{入|はい}ってきました。{女|おんな}の{先生|せんせい}です。{名|な}まえは「{森|もり}」です。「{森|もり}の{中|なか}の{森|もり}です。{木|き}が{三本|さんぼん}です。」と{先生|せんせい}はいって、{字|じ}を{大|おお}きくかきました。{学生|がくせい}はわらいました。わたしの{名|な}まえには{木|き}が{二本|にほん}あります。「{林|はやし}」です。
+A new teacher came in. She is a woman. Her name is Mori. "Mori as in forest. Three trees," she said, and wrote the character large. The students laughed. My name has two trees in it. It is Hayashi.
+夕
+A day off at the river
+{休|やす}みの{日|ひ}、{川|かわ}にいきました。{水|みず}はつめたくて、{足|あし}を{入|い}れると{気|き}もちがいいです。{小|ちい}さい{貝|かい}と{白|しろ}い{石|いし}をひろいました。{川上|かわかみ}から{竹|たけ}のはが{一|いち}まいながれてきました。{夕|ゆう}がたまで{水|みず}の{音|おと}をきいていました。
+On my day off I went to the river. The water is cold, and it feels good to put your feet in. I picked up small shells and white stones. A single bamboo leaf came floating down from upstream. I listened to the sound of the water until evening.
+夕
+Grandfather at ninety
+おじいさんは{九十|きゅうじゅっ}さいです。{耳|みみ}はすこしとおいですが、{目|め}はいいです。{一日|いちにち}に{本|ほん}を{一|いっ}さつよみます。{足|あし}も{早|はや}いです。{町|まち}の{人|ひと}は「{先生|せんせい}」とよびます。むかし、{小学校|しょうがっこう}の{先生|せんせい}でした。{力|ちから}のある{字|じ}をかきます。
+Grandfather is ninety. He is a little hard of hearing, but his eyes are good. He reads a book a day. He is quick on his feet too. People in town call him "sensei". Long ago he was a primary school teacher. He writes with a strong hand.
+夕
+The campfire
+{山|やま}の{上|うえ}で{火|ひ}をおこしました。{木|き}を{立|た}てて、{下|した}に{草|くさ}を{入|い}れます。{火|ひ}は{小|ちい}さく{赤|あか}く{生|う}まれて、だんだん{大|おお}きくなります。{九人|きゅうにん}で{火|ひ}を{見|み}ながら、うたをうたいました。{空|そら}には{月|つき}が{出|で}ています。{天の川|あまのがわ}も{見|み}えました。
+We lit a fire on top of the mountain. You stand the wood up and put grass underneath. The fire is born small and red, and slowly grows. The nine of us sang songs while watching the fire. The moon is out in the sky. We could see the Milky Way too.
+夕
+The king's ears
+{王|おう}さまの{耳|みみ}はとても{大|おお}きいです。{王|おう}さまはそれが{気|き}になって、いつもぼうしをかぶっています。ある{日|ひ}、{村|むら}の{女|おんな}の{子|こ}がいいました。「{大|おお}きい{耳|みみ}は、{人|ひと}のはなしがよくきこえる{耳|みみ}です。」{王|おう}さまはぼうしをとりました。それから{村人|むらびと}のはなしをよくきく{王|おう}さまになりました。
+The king's ears are very big. It bothers him, so he always wears a hat. One day a village girl said, "Big ears are ears that hear people well." The king took off his hat. From then on he became a king who listened closely to the villagers.
+夕
+Writing sentences
+{文|ぶん}を{一|ひと}つかきます。「{犬|いぬ}が{川|かわ}に{入|はい}りました。」{先生|せんせい}は{赤|あか}い{字|じ}で「{正|ただ}しい」とかきました。つぎは{二|ふた}つかきます。「{空|そら}が{青|あお}いです。{花|はな}が{白|しろ}いです。」{文|ぶん}が{二|ふた}つ{三|みっ}つかけると、{文字|もじ}を{学|まな}ぶのがたのしくなります。
+I write one sentence. "The dog went into the river." The teacher wrote "correct" in red. Next I write two. "The sky is blue. The flowers are white." Once you can write two or three sentences, learning characters becomes fun.
+夕
+A toy of thread and shells
+{糸|いと}と{貝|かい}でおもちゃをつくります。{赤|あか}い{糸|いと}に{白|しろ}い{貝|かい}を{五|いつ}つとおします。ふると、いい{音|おと}が{出|で}ます。{男|おとこ}の{子|こ}も{女|おんな}の{子|こ}も{一|ひと}つずつもっています。{雨|あめ}の{日|ひ}は、うちの{中|なか}で{音|おと}を{出|だ}してあそびます。{犬|いぬ}がびっくりして{立|た}ち{上|あ}がりました。
+We make a toy from thread and shells. You string five white shells on a red thread. When you shake it, it makes a nice sound. The boys and the girls each have one. On rainy days they play indoors making noise with them. The dog jumped up in surprise.
+夕
+The village festival
+{八月|はちがつ}、{村|むら}のまつりがあります。{男|おとこ}の{人|ひと}はたいこをたたいて、{女|おんな}の{人|ひと}はおどります。{子|こ}どもは{金|きん}ぎょすくいをします。{百円|ひゃくえん}で{三|さん}かいできます。{夕|ゆう}がたから{花火|はなび}もあがります。{一年|いちねん}で{一|いち}ばんにぎやかな{日|ひ}です。
+In August there is the village festival. The men beat drums and the women dance. The children scoop goldfish. You get three tries for a hundred yen. From evening there are fireworks too. It is the liveliest day of the year.
+夕
+Bamboo
+{竹|たけ}は{早|はや}く{大|おお}きくなります。{一日|いちにち}に{一|いち}メートルのびる{日|ひ}もあります。{竹|たけ}の{中|なか}は{空|から}です。{七月|しちがつ}には{竹|たけ}にねがいをかざります。{竹|たけ}の{子|こ}は{四月|しがつ}に{土|つち}から{出|で}てきます。たべるとおいしいです。
+Bamboo grows fast. Some days it grows a metre in a day. The inside of bamboo is empty. In July people hang wishes on bamboo. Bamboo shoots come out of the ground in April. They are good to eat.
+夕
+The rice field in June
+{田|た}んぼに{水|みず}が{入|はい}りました。{空|そら}がうつって、{田|た}んぼは{青|あお}く{見|み}えます。{白|しろ}いとりが{一|いち}わ{立|た}っています。{男|おとこ}の{人|ひと}が{二人|ふたり}、{土|つち}を{足|あし}でふんでいます。{六月|ろくがつ}の{村|むら}はしずかです。{夕日|ゆうひ}で{水|みず}が{赤|あか}くなりました。
+Water has been let into the rice field. It reflects the sky, so the field looks blue. A white bird stands there. Two men are treading the soil with their feet. The village in June is quiet. The water turned red in the evening sun.
+夕
+Before sunrise
+あさ{早|はや}く{目|め}がさめました。{足|あし}が{音|おと}を{立|た}てないように、そっと{下|した}へおります。{犬|いぬ}はもう{立|た}っていました。いっしょに{日|ひ}の{出|で}を{見|み}ます。{空|そら}が{白|しろ}から{赤|あか}へ、{赤|あか}から{青|あお}へかわります。{一日|いちにち}がはじまります。
+I woke early in the morning. I go downstairs quietly so my feet make no sound. The dog was already up. We watch the sunrise together. The sky changes from white to red, from red to blue. The day begins.
+夕
+My small white car
+{車|くるま}を{一|いち}だいかいました。{白|しろ}くて{小|ちい}さい{車|くるま}です。お{金|かね}を{三年|さんねん}ためました。{休|やす}みの{日|ひ}に{山|やま}や{川|かわ}へいきます。{犬|いぬ}はまどから{空|そら}を{見|み}ています。{雨|あめ}の{日|ひ}も{出|で}かけられます。{車|くるま}に{名|な}まえをつけました。「{白玉|しらたま}」です。
+I bought a car. It is small and white. I saved money for three years. On days off I go to the mountains and rivers. The dog watches the sky from the window. I can go out on rainy days too. I gave the car a name: Shiratama, "rice dumpling".
+夕
+How many at our school
+{学校|がっこう}の{学生|がくせい}は{三百人|さんびゃくにん}です。{男子|だんし}が{百四十人|ひゃくよんじゅうにん}、{女子|じょし}が{百六十人|ひゃくろくじゅうにん}です。{一年生|いちねんせい}は{九十人|きゅうじゅうにん}{入|はい}りました。{先生|せんせい}は{二十人|にじゅうにん}います。{小|ちい}さい{町|まち}の{中|なか}では{大|おお}きい{学校|がっこう}です。
+The school has three hundred students. There are 140 boys and 160 girls. Ninety first-years joined. There are twenty teachers. For a small town, it is a big school.
+夕
+Rain in the forest
+{森|もり}に{雨|あめ}がふります。{木|き}の{上|うえ}から{水|みず}の{玉|たま}がおちて、{草|くさ}や{花|はな}にあたります。{虫|むし}は{石|いし}の{下|した}に{入|はい}ります。{雨水|あまみず}は{土|つち}の{中|なか}をとおって、{川|かわ}に{出|で}ます。{森|もり}は{大|おお}きい{水|みず}がめです。{雨|あめ}の{音|おと}は{森|もり}のうたです。
+Rain falls on the forest. Drops fall from the treetops and land on grass and flowers. The insects go under the stones. The rainwater passes through the soil and comes out in the river. The forest is a big water jar. The sound of rain is the forest's song.
+夕
+The lost boy
+{町|まち}で{小|ちい}さい{男|おとこ}の{子|こ}がないていました。「{名|な}まえは？」「たろう。{五|ご}さい。」{手|て}に{赤|あか}い{車|くるま}のおもちゃをもっています。{女|おんな}の{人|ひと}が{二人|ふたり}、{左右|さゆう}を{見|み}ながらはしってきました。「たろう！」{子|こ}どもは{立|た}ちあがって、{大|おお}きいこえでこたえました。
+In town a little boy was crying. "What's your name?" "Taro. I'm five." He is holding a red toy car. Two women came running, looking left and right. "Taro!" The child stood up and answered in a loud voice.
+夕
+Moon viewing
+{九月|くがつ}{十五日|じゅうごにち}は{月見|つきみ}の{日|ひ}です。{白|しろ}いだんごを{十五|じゅうご}こつくって、{草|くさ}といっしょにかざります。{月|つき}が{山|やま}の{上|うえ}に{出|で}ました。{大|おお}きくてまるい{月|つき}です。{虫|むし}の{音|ね}もきこえます。
+The fifteenth of September is moon-viewing day. We make fifteen white dumplings and set them out with grasses. The moon rose over the mountain. It is a big, round moon. You can hear the insects singing too.
+夕
+Hands
+{手|て}を{見|み}てください。{右手|みぎて}と{左手|ひだりて}、ゆびは{十本|じゅっぽん}あります。{手|て}で{字|じ}をかいて、{手|て}で{花|はな}をうえます。{力|ちから}を{入|い}れると、{石|いし}ももてます。{人|ひと}と{人|ひと}が{手|て}をつなぐと、{気|き}もちがつたわります。{手|て}は{小|ちい}さいですが、{大|おお}きいことができます。
+Look at your hands. Right hand and left hand, ten fingers. With hands we write, and with hands we plant flowers. Put some strength in and they can lift a stone. When two people hold hands, feelings pass between them. Hands are small, but they can do big things.
+夕
+Getting up early
+「{早|はや}おきは{三文|さんもん}のとく」といいます。{早|はや}くおきると、いいことがあるといういみです。けさは{五|ご}じにおきました。{空|そら}は{青|あお}く、{空気|くうき}はつめたいです。{川|かわ}まであるくと、{白|しろ}い{花|はな}がさいていました。たしかに、いいことがありました。
+They say "the early riser gains three coins". It means good things come if you get up early. This morning I got up at five. The sky was blue and the air was cold. When I walked to the river, white flowers were in bloom. Sure enough, something good happened.
+夕
+The watermelon
+なつです。{大|おお}きいすいかを{一|ひと}つかいました。{八百円|はっぴゃくえん}でした。{川|かわ}の{水|みず}でひやします。きると、{中|なか}は{赤|あか}くて、たねはくろいです。{子|こ}どもが{六人|ろくにん}あつまりました。たねを{口|くち}から{出|だ}して、だれが{一|いち}ばんとおくまでとばせるか、くらべます。
+It is summer. I bought a big watermelon. It was eight hundred yen. We chill it in the river water. Cut open, the inside is red and the seeds are black. Six children gathered. They spit the seeds out and compete to see who can send them furthest.
+夕
+A thousand stone steps
+{山|やま}の{上|うえ}まで{石|いし}のかいだんが{千|せん}だんあります。{下|した}から{見上|みあ}げると、{空|そら}までつづくようです。{百|ひゃく}だんのぼって{休|やす}み、また{百|ひゃく}だんのぼります。{足|あし}に{力|ちから}が{入|はい}りません。{上|うえ}についたとき、{町|まち}も{川|かわ}も{小|ちい}さく{見|み}えました。{気|き}もちのいい{天気|てんき}でした。
+There are a thousand stone steps to the top of the mountain. Looking up from below, they seem to go on to the sky. I climb a hundred steps and rest, then climb a hundred more. My legs have no strength left. When I reached the top, the town and the river looked small. The weather was lovely.
+夕
+The blue jewel
+むかし、{川|かわ}の{中|なか}に{青|あお}い{玉|たま}がありました。{月|つき}の{出|で}る{夕|ゆう}べ、{玉|たま}はひかります。{村|むら}の{男|おとこ}が{玉|たま}を{見|み}つけて、{王|おう}さまにもっていきました。{王|おう}さまは{金|きん}を{百|ひゃく}まい{出|だ}しました。でも{男|おとこ}は「{金|きん}はいりません。{村|むら}に{学校|がっこう}をください。」といいました。
+Long ago there was a blue jewel in the river. On evenings when the moon rose, the jewel shone. A man from the village found it and took it to the king. The king offered a hundred pieces of gold. But the man said, "I don't need gold. Please give the village a school."
+夕
+A first-grader's day
+{一年生|いちねんせい}の{一日|いちにち}です。あさ、{先生|せんせい}に「おはようございます。」といいます。{文字|もじ}を{学|まな}んで、かずを{学|まな}びます。{休|やす}みじかんはそとではしります。{天気|てんき}のいい{日|ひ}は{空|そら}の{下|した}でおべんとうです。{夕|ゆう}がた、{大|おお}きいこえで「さようなら。」といいます。
+This is a first-grader's day. In the morning they say "Good morning" to the teacher. They learn letters and they learn numbers. At break they run outside. On fine days they eat their packed lunch under the sky. In the evening they say "Goodbye" in a loud voice.
+夕
+I am a dog
+わたしは{犬|いぬ}です。{名|な}まえは「{小石|こいし}」です。{小|ちい}さくて、{白|しろ}いからです。あさ、{男|おとこ}の{子|こ}と{川|かわ}まではしります。{草|くさ}のにおい、{土|つち}のにおい、{水|みず}のにおい。{耳|みみ}を{立|た}てると、{虫|むし}の{音|おと}がきこえます。{夕|ゆう}がたは{男|おとこ}の{子|こ}の{足|あし}の{上|うえ}でねます。
+I am a dog. My name is Koishi, "pebble", because I am small and white. In the morning I run to the river with the boy. The smell of grass, the smell of earth, the smell of water. When I prick up my ears, I can hear the insects. In the evening I sleep on the boy's feet.
+夕
+New Year's money
+{正月|しょうがつ}に{子|こ}どもはお{年玉|としだま}をもらいます。{小|ちい}さいふくろにお{金|かね}が{入|はい}っています。{千円|せんえん}のこともあれば、{五千円|ごせんえん}のこともあります。{女|おんな}の{子|こ}は{本|ほん}をかいます。{男|おとこ}の{子|こ}は{車|くるま}のおもちゃです。{大人|おとな}は{一年|いちねん}で{一|いち}ばんお{金|かね}が{出|で}ていく{月|つき}だといいます。
+At New Year children receive gift money. There is money inside a little envelope. Sometimes it is a thousand yen, sometimes five thousand. The girl buys a book. The boy buys a toy car. Adults say it is the month when the most money goes out all year.
+夕
+Names of flowers
+{花|はな}の{名|な}まえを{学|まな}びました。{白|しろ}くて{小|ちい}さい{花|はな}は「すずらん」。{赤|あか}くて{大|おお}きい{花|はな}は「ばら」。{青|あお}い{花|はな}は「あさがお」です。{草花|くさばな}の{本|ほん}を{手|て}に、{森|もり}や{林|はやし}をあるきます。{名|な}まえがわかると、{花|はな}が{人|ひと}のように{見|み}えてきます。
+I learned the names of flowers. The small white flower is lily of the valley. The big red flower is the rose. The blue flower is morning glory. With a book of wild flowers in hand, I walk in the forests and woods. Once you know their names, flowers start to look like people.
+夕
+Listening
+{目|め}をとじて、{音|おと}をききます。{雨|あめ}の{音|おと}、{川|かわ}の{音|おと}、{車|くるま}の{音|おと}。{町|まち}にはいろいろな{音|おと}があります。{竹|たけ}の{林|はやし}では、{竹|たけ}と{竹|たけ}があたって、たかい{音|おと}が{出|で}ます。{夕|ゆう}がた、とおくの{学校|がっこう}からうたがきこえました。{耳|みみ}は{休|やす}みません。
+I close my eyes and listen. The sound of rain, the sound of the river, the sound of cars. A town has all kinds of sounds. In the bamboo grove, bamboo knocks on bamboo and makes a high sound. In the evening I heard singing from a school far away. The ears never rest.
+夕
+Six children
+うちは{子|こ}どもが{六人|ろくにん}います。{男|おとこ}の{子|こ}が{四人|よにん}、{女|おんな}の{子|こ}が{二人|ふたり}です。{一|いち}ばん{上|うえ}は{十八|じゅうはっ}さいで{大学生|だいがくせい}、{一|いち}ばん{下|した}は{三|さん}さいです。ごはんのとき、{口|くち}が{八|やっ}つあります。お{金|かね}も{早|はや}く{出|で}ていきます。でも、うちの{中|なか}はいつもにぎやかです。
+There are six children in our family. Four boys and two girls. The oldest is eighteen and at university, the youngest is three. At mealtimes there are eight mouths. Money goes out fast too. But the house is always lively.
+夕
+Clouds
+{空|そら}を{見上|みあ}げます。{青|あお}い{空|そら}に{白|しろ}いくもが{三|みっ}つ。{一|ひと}つは{犬|いぬ}、{一|ひと}つは{車|くるま}、{一|ひと}つは{貝|かい}に{見|み}えます。くもはゆっくり{右|みぎ}から{左|ひだり}へうごきます。{草|くさ}の{上|うえ}にねて{見|み}ていると、{早|はや}く{一日|いちにち}がすぎます。{天気|てんき}のいい{日|ひ}のたのしみです。
+I look up at the sky. Three white clouds in a blue sky. One looks like a dog, one like a car, one like a shell. The clouds move slowly from right to left. Lying on the grass watching them, the day goes by quickly. It is the pleasure of a fine day.
+夕
+The school in the mountains
+{山|やま}の{中|なか}の{小学校|しょうがっこう}は、{学生|がくせい}が{七人|しちにん}です。{先生|せんせい}は{二人|ふたり}。{一年生|いちねんせい}から{六年生|ろくねんせい}まで、いっしょに{学|まな}びます。{大|おお}きい{子|こ}が{小|ちい}さい{子|こ}に{字|じ}をおしえます。{休|やす}みじかんは{川|かわ}で{虫|むし}や{貝|かい}をさがします。みんな{名|な}まえでよびあう、あたたかい{学校|がっこう}です。
+The primary school in the mountains has seven pupils. There are two teachers. From first grade to sixth grade, they all learn together. The big children teach the small ones their letters. At break they look for insects and shells in the river. It is a warm school where everyone is on first-name terms.
+夕
+Grandmother's knitting
+おばあさんは{糸|いと}でセーターをあみます。{赤|あか}い{糸|いと}、{白|しろ}い{糸|いと}、{青|あお}い{糸|いと}。{手|て}は{早|はや}くうごきますが、{目|め}は{糸|いと}を{見|み}ていません。{一月|ひとつき}で{一|いち}まいできます。ことしは{犬|いぬ}のセーターもできました。{犬|いぬ}は{気|き}に{入|い}って、{一日|いちにち}じゅうきています。
+Grandmother knits sweaters. Red yarn, white yarn, blue yarn. Her hands move fast, but her eyes are not on the yarn. She finishes one in a month. This year she made one for the dog too. The dog likes it and wears it all day.
+夕
+Water
+{人|ひと}は{水|みず}がないと{生|い}きられません。{一日|いちにち}に{二|に}リットルの{水|みず}がいります。{山|やま}にふった{雨|あめ}は{川|かわ}になって、{町|まち}までとどきます。{水|みず}を{出|だ}したままにしないでください。{森|もり}と{川|かわ}をきれいにすると、{水|みず}もおいしくなります。{一口|ひとくち}の{水|みず}に{森|もり}が{入|はい}っています。
+People cannot live without water. We need two litres a day. Rain that falls on the mountains becomes a river and reaches the town. Please don't leave the water running. Keep the forests and rivers clean and the water tastes better too. In one mouthful of water there is a forest.
+夕
+The weather forecast
+{天気|てんき}よほうを{見|み}ます。あしたは{雨|あめ}、あさっては{大雨|おおあめ}です。{三日|みっか}{先|さき}ははれます。{雨|あめ}の{日|ひ}は{本|ほん}をよんで、{気|き}を{休|やす}めます。{天気|てんき}のいい{日|ひ}は{山|やま}へ{出|で}かけます。{空|そら}を{見|み}て{一日|いちにち}をきめるのは、たのしいです。
+I check the weather forecast. Tomorrow rain, the day after heavy rain. Three days from now it will clear. On rainy days I read and rest my mind. On fine days I head for the mountains. Deciding my day by looking at the sky is fun.
+夕
+The ten-yen coin
+{十円玉|じゅうえんだま}を{一|いち}まいひろいました。{目|め}の{先|さき}の{草|くさ}の{中|なか}でひかっていました。{小|ちい}さいお{金|かね}ですが、だれかのお{金|かね}です。{町|まち}のこうばんにもっていきました。{男|おとこ}の{人|ひと}は「えらいですね。」といって、わたしの{名|な}まえをかきました。{気|き}もちよくうちへかえりました。
+I picked up a ten-yen coin. It was shining in the grass right in front of me. It is a small amount, but it is somebody's money. I took it to the police box in town. The man said, "Good for you," and wrote down my name. I went home feeling good.
+夕
+Morning exercise
+あさ、そとでたいそうをします。{手|て}を{上|うえ}に、{足|あし}を{左右|さゆう}に。{右足|みぎあし}で{立|た}って{十|じゅう}かぞえ、{左足|ひだりあし}で{立|た}って{十|じゅう}かぞえます。{空気|くうき}を{大|おお}きくすって、{口|くち}から{出|だ}します。{力|ちから}が{出|で}てきます。{一日|いちにち}{休|やす}むと、からだがおもいです。
+In the morning I exercise outside. Hands up, legs out to the sides. I stand on my right leg and count to ten, then on my left and count to ten. I breathe the air in deeply and let it out through my mouth. I feel energy coming. If I skip a day, my body feels heavy.
+夕
+Characters were pictures
+{文字|もじ}は、むかしはえでした。「{山|やま}」は{山|やま}のかたち、「{川|かわ}」は{水|みず}のながれです。「{木|き}」が{二本|にほん}で「{林|はやし}」、{三本|さんぼん}で「{森|もり}」。「{日|ひ}」と「{月|つき}」は{空|そら}にあります。「{休|やす}む」は、{人|ひと}が{木|き}のそばにいます。{文字|もじ}を{見|み}ると、むかしの{人|ひと}の{目|め}が{見|み}えます。
+Characters used to be pictures. 山 is the shape of a mountain, 川 is flowing water. Two 木 make 林, a wood; three make 森, a forest. 日 and 月 are in the sky. In 休む, to rest, a person is beside a tree. Look at the characters and you see through the eyes of people long ago.
+首
+A day at the company
+{今日|きょう}は{九時|くじ}に{会社|かいしゃ}に{行|い}きました。あさは{長|なが}い{会|かい}ぎがありました。{社長|しゃちょう}が{来年|らいねん}のことについて{言|い}いました。{後|あと}で{新|あたら}しい{社内|しゃない}ルールを{作|つく}ります。{自分|じぶん}の{時間|じかん}は{三十分|さんじゅっぷん}だけでした。{外|そと}に{出|で}て、{高|たか}い{空|そら}を{見|み}ました。
+Today I went to the company at nine. In the morning there was a long meeting. The president spoke about next year. Later we will make new in-house rules. I had only thirty minutes to myself. I went outside and looked at the high sky.
+首
+Learning to grow rice
+{外国|がいこく}から{来|き}た{人|ひと}に{会|あ}いました。{日本|にほん}に{来|き}て{二年|にねん}だと{言|い}います。{米|こめ}の{作|つく}り{方|かた}を{学|まな}んでいます。{自分|じぶん}の{国|くに}に{同|おな}じ{米|こめ}はないそうです。{今年|ことし}は{田|た}んぼで{米|こめ}を{作|つく}って、{来年|らいねん}{国|くに}にかえります。「{体|からだ}はつかれるけど、たのしい。」と{明|あか}るく{言|い}いました。
+I met someone who came from abroad. They say they have been in Japan two years. They are learning how to grow rice. Apparently their own country doesn't have the same rice. This year they will grow rice in the paddies, and next year go home. "It's tiring, but fun," they said cheerfully.
+首
+The new city hall
+{市|し}やくしょは{市内|しない}の{東|ひがし}に{新|あたら}しくできました。{前|まえ}より{明|あか}るくて、{通|とお}りからよく{見|み}えます。{入口|いりぐち}で{用|よう}じを{言|い}うと、{行|い}く{方|ほう}をおしえてくれます。{時間|じかん}は{九時|くじ}から{五時|ごじ}までです。{公|おおやけ}の{場|ば}なので、だれでも{入|はい}れます。
+The new city hall was built in the east of the city. It is brighter than before and easy to see from the street. Say what you need at the entrance and they tell you which way to go. It is open from nine to five. It is a public place, so anyone can go in.
+首
+A stronger body
+{体|からだ}を{強|つよ}くしたいと{思|おも}いました。{今|いま}、{自分|じぶん}でメニューを{作|つく}っています。あさ、{三十分|さんじゅっぷん}はしります。{後|あと}で{首|くび}と{足|あし}をのばします。{同|おな}じことを{一年間|いちねんかん}つづけるつもりです。{当|あ}たり{前|まえ}のことをつづけるのが、いちばんむずかしいです。{体|からだ}が{強|つよ}くなると、{気分|きぶん}も{明|あか}るくなります。
+I decided I wanted a stronger body. Right now I am making my own programme. In the morning I run for thirty minutes. Afterwards I stretch my neck and legs. I intend to keep the same routine for a year. Keeping up the obvious things is the hardest. When the body gets stronger, the mood brightens too.
+首
+Directions to the venue
+{東口|ひがしぐち}を{出|で}て、{大通|おおどお}りをまっすぐ{行|い}きます。ビルとビルの{間|あいだ}を{右|みぎ}に{入|はい}ります。そこが{今日|きょう}の{会場|かいじょう}です。{時間|じかん}の{十分|じゅっぷん}{前|まえ}に{来|き}てください。{分|わ}からない{時|とき}は、{外|そと}からよんでください。{中|なか}から{出|で}て{行|い}きます。
+Leave by the east exit and go straight along the main street. Turn right between two buildings. That is today's venue. Please come ten minutes before the time. If you can't find it, call from outside. I will come out.
+首
+Saying what you think
+{先生|せんせい}は「{自分|じぶん}で{思|おも}ったことを{言|い}ってください。」と{言|い}います。{同|おな}じこたえでなくてもいいのです。なぜそう{思|おも}うかを{言|い}うのがだいじです。{今回|こんかい}は「{強|つよ}い{国|くに}とはどんな{国|くに}か」について{言|い}い{合|あ}いました。{時間|じかん}が{来|き}ても、だれも{立|た}ちませんでした。{後|あと}でノートに{長|なが}い{文|ぶん}をかきました。
+The teacher says, "Please say what you yourself think." It doesn't have to be the same answer as everyone else. What matters is saying why you think so. This time we debated "What makes a strong country?" Even when time was up, nobody stood. Afterwards I wrote a long piece in my notebook.
+首
+My own company
+{今年|ことし}、{自分|じぶん}の{会社|かいしゃ}を{作|つく}りました。{社内|しゃない}にいるのは{今|いま}、{三人|さんにん}だけです。{市場|しじょう}は{国内|こくない}だけでなく、{外国|がいこく}にもあります。{来月|らいげつ}、{東京|とうきょう}で{新|あたら}しい{人|ひと}に{会|あ}います。{長|なが}い{目|め}で{見|み}て、{強|つよ}い{会社|かいしゃ}にしたいと{思|おも}います。{体|からだ}に{気|き}をつけて、{前|まえ}に{行|い}きます。
+This year I started my own company. Right now there are only three of us. The market is not only at home but abroad too. Next month I will meet new people in Tokyo. Taking the long view, I want to make it a strong company. I will look after my health and move forward.
+首
+Wild flowers
+{野|の}の{花|はな}は{強|つよ}いです。{雨|あめ}の{後|あと}も、すぐに{立|た}ち{上|あ}がります。{高|たか}い{山|やま}の{上|うえ}にも、{通|とお}りのはしにもさきます。{名前|なまえ}を{言|い}える{人|ひと}はすくないですが、まいとし{同|おな}じ{時|とき}に{出|で}てきます。{自分|じぶん}の{力|ちから}で{生|い}きる{花|はな}を{見|み}ると、{明日|あした}もがんばろうと{思|おも}います。
+Wild flowers are strong. Even after rain, they stand straight back up. They bloom on high mountains and at the edge of streets. Few people can name them, but they come out at the same time every year. When I see flowers living by their own strength, I think: I'll do my best tomorrow too.
+首
+Three Yamadas
+{会社|かいしゃ}に{同|おな}じ{名前|なまえ}の{人|ひと}が{二人|ふたり}います。{山田|やまだ}さんです。{一人|ひとり}は{体|からだ}が{大|おお}きくて、もう{一人|ひとり}は{小|ちい}さいです。それで「{大|おお}きい{方|ほう}の{山田|やまだ}さん」「{小|ちい}さい{方|ほう}の{山田|やまだ}さん」と{言|い}います。{今日|きょう}、{三人目|さんにんめ}の{山田|やまだ}さんが{入社|にゅうしゃ}しました。{今回|こんかい}はどうよぶか、みんなでかんがえています。
+There are two people with the same name at the company: Yamada. One is big and the other is small. So we say "the big Yamada" and "the small Yamada". Today a third Yamada joined. Everyone is wondering what to call this one.
+首
+Before going abroad
+{来年|らいねん}、{外国|がいこく}に{行|い}きます。{行|い}く{前|まえ}に、その{国|くに}のことばを{学|まな}びます。{一日|いちにち}{一時間|いちじかん}、{本|ほん}を{用|もち}いて{自分|じぶん}でやります。{分|わ}からない{時|とき}は、その{国|くに}から{来|き}た{人|ひと}に{会|あ}ってききます。{長|なが}い{間|あいだ}の{思|おも}いが、やっと{本当|ほんとう}になります。{今|いま}から{気|き}もちが{高|たか}まっています。
+Next year I am going abroad. Before I go, I am learning the language of that country. One hour a day, by myself with a book. When I don't understand, I meet someone from that country and ask. Something I have wanted for a long time is finally becoming real. I am excited already.
+少
+Breakfast
+{朝|あさ}{七時|しちじ}に{家|いえ}を{出|で}る{前|まえ}に、{朝食|ちょうしょく}を{食|た}べます。パンを{半分|はんぶん}に{切|き}って、たまごと{少|すこ}しのやさいをのせます。{台|だい}どころで{立|た}って{食|た}べる{日|ひ}も{多|おお}いです。{時計|とけい}を{見|み}ながら、{新聞|しんぶん}を{少|すこ}し{見|み}ます。{電車|でんしゃ}の{時間|じかん}は{七時半|しちじはん}です。{今日|きょう}も{元気|げんき}に{行|い}ってきます。
+I eat breakfast before leaving home at seven in the morning. I cut the bread in half and put egg and a few vegetables on it. Many days I eat standing in the kitchen. Watching the clock, I glance at the newspaper. The train is at half past seven. Off I go for another day.
+少
+A phone call
+{午後|ごご}{九時|くじ}に{電話|でんわ}が{来|き}ました。{北海道|ほっかいどう}のしりあいです。「{元気|げんき}？{今|いま}、{何|なに}をしている？」「{本|ほん}を{書|か}いているよ。」{話|はなし}は{一時間|いちじかん}つづきました。{近|ちか}いうちに{会|あ}うことにして、{電話|でんわ}を{切|き}りました。{心|こころ}が{明|あか}るくなりました。
+At nine in the evening the phone rang. It was an acquaintance in Hokkaido. "How are you? What are you up to?" "I'm writing a book." We talked for an hour. We agreed to meet soon and hung up. My heart felt lighter.
+少
+Asking the way to city hall
+「すみません、{市|し}やくしょへの{道|みち}を{教|おし}えてください。」「この{道|みち}をまっすぐ{行|い}って、{二|ふた}つ{目|め}のしんごうを{右|みぎ}です。{工場|こうじょう}の{前|まえ}を{通|とお}って、{西|にし}へ{五分|ごふん}あるきます。」「{近|ちか}いですね。」「ええ。{分|わ}からなかったら、また{聞|き}いてください。」{知|し}らない{町|まち}で、{心|こころ}が{少|すこ}しかるくなりました。
+"Excuse me, could you tell me the way to the city hall?" "Go straight along this road and turn right at the second traffic light. Pass the factory and walk five minutes west." "That's close." "Yes. If you get lost, ask again." In a town I didn't know, my heart felt a little lighter.
+少
+Three years of diaries
+{日記|にっき}を{書|か}いて{三年|さんねん}になります。{朝|あさ}、{会社|かいしゃ}に{行|い}く{前|まえ}に{十分間|じゅっぷんかん}{書|か}きます。{食|た}べたもの、{会|あ}った{人|ひと}、{考|かんが}えたこと。{少|すこ}しでもかならず{書|か}きます。{後|あと}で{見|み}ると、{自分|じぶん}の{心|こころ}のうごきが{分|わ}かります。{書|か}くことは{考|かんが}えることだと{知|し}りました。
+I have been keeping a diary for three years. In the morning, before going to work, I write for ten minutes. What I ate, who I met, what I thought. Even if only a little, I always write. Looking back later, I can see how my mind has moved. I have learned that writing is thinking.
+少
+The northern sea
+{休|やす}みに{北|きた}の{海|うみ}へ{行|い}きました。{電車|でんしゃ}で{二時間半|にじかんはん}です。{海|うみ}は{広|ひろ}くて、{人|ひと}は{少|すく}なかったです。さかなを{売|う}るみせで、{新|あたら}しいさかなを{食|た}べました。{夕方|ゆうがた}、{西|にし}の{空|そら}が{赤|あか}くなるのを{何|なに}も{考|かんが}えないで{見|み}ていました。{心|こころ}が{元|もと}にもどりました。
+On holiday I went to the sea in the north. It is two and a half hours by train. The sea was wide and there were few people. At a shop selling fish I ate fresh fish. In the evening I watched the western sky turn red without thinking of anything. My mind went back to how it should be.
+少
+Japanese class
+クラスは{午前|ごぜん}{十時|じゅうじ}にはじまります。{先生|せんせい}は{話|はな}すのが{早|はや}いですが、{分|わ}からない{点|てん}を{聞|き}くと、{書|か}いて{教|おし}えてくれます。{今日|きょう}は{数|かず}の{言|い}い{方|かた}を{学|まな}びました。{半分|はんぶん}は{知|し}っていましたが、「{何本|なんぼん}」「{何台|なんだい}」は{新|あたら}しかったです。{家|いえ}でもう{一回|いっかい}{書|か}きます。
+Class starts at ten in the morning. The teacher speaks fast, but when I ask about a point I don't understand, she writes it down and explains. Today we learned how to say numbers. I knew half of it, but "how many long things" and "how many machines" were new. I will write them once more at home.
+少
+Selling bread at the morning market
+{朝市|あさいち}で{自分|じぶん}の{作|つく}ったパンを{売|う}ります。{台|だい}の{上|うえ}に{三十|さんじゅっ}こならべます。{九時|くじ}には{半分|はんぶん}{売|う}れました。「{何|なに}が{入|はい}っていますか。」とよく{聞|き}かれるので、カードに{書|か}きました。{近|ちか}くの{人|ひと}と{話|はな}すのがたのしいです。お{金|かね}を{数|かぞ}えるのは{後|あと}にします。
+I sell bread I made myself at the morning market. I lay out thirty on the stand. By nine, half had sold. People often ask, "What's in it?", so I wrote it on a card. I enjoy talking with the neighbours. I leave counting the money for later.
+少
+The stopped clock
+{時計|とけい}が{止|と}まりました。でんちを{新|あたら}しくしても、うごきません。ふるい{時計|とけい}です。{直|なお}せる{人|ひと}を{知|し}らないかと、{近|ちか}くの{人|ひと}に{聞|き}きました。「{西口|にしぐち}に{時計|とけい}を{直|なお}す{人|ひと}がいますよ。」と{教|おし}えてくれました。{行|い}ってみると、{三十分|さんじゅっぷん}で{直|なお}りました。{時計|とけい}の{音|おと}がまた{家|いえ}に{聞|き}こえます。
+The clock stopped. Even with a new battery, it won't run. It is an old clock. I asked a neighbour if they knew anyone who could fix it. "There's a clock repairer by the west exit," they told me. I went, and it was fixed in thirty minutes. The sound of the clock can be heard in the house again.
+少
+Half a year at the factory
+{今|いま}の{会社|かいしゃ}に{入|はい}って{半年|はんとし}です。{工場|こうじょう}で{車|くるま}のパーツを{作|つく}っています。{朝|あさ}は{早|はや}いし、{立|た}っている{時間|じかん}も{長|なが}いです。でも、{自分|じぶん}の{作|つく}ったものが{海|うみ}の{外|そと}の{国|くに}まで{行|い}くと{思|おも}うと、{心|こころ}が{強|つよ}くなります。{近|ちか}いうちに、{新|あたら}しいきかいのつかい{方|かた}も{教|おし}えてもらいます。
+It has been half a year since I joined my current company. I make car parts at the factory. Mornings are early and I am on my feet for long hours. But when I think that what I made travels to countries overseas, I feel stronger. Soon I will be taught how to use the new machine too.
+少
+A quiet afternoon
+{午後|ごご}、{家|いえ}には{自分|じぶん}{一人|ひとり}です。{電話|でんわ}も{止|と}めて、{広|ひろ}いつくえに{本|ほん}とノートをおきます。{少|すこ}し{書|か}いて、{少|すこ}し{考|かんが}えます。{外|そと}から{子|こ}どもの{元気|げんき}なこえが{聞|き}こえます。{何|なに}もしない{時間|じかん}も{生活|せいかつ}には{大切|たいせつ}だと{思|おも}います。{心|こころ}が{直|なお}っていくのが{分|わ}かります。
+In the afternoon I am alone in the house. I switch off the phone and put a book and a notebook on the wide desk. I write a little and think a little. From outside I can hear children's lively voices. I think time doing nothing matters in life too. I can feel my mind mending.
+黒
+The weekly shop
+{週|しゅう}まつに{一週間分|いっしゅうかんぶん}の{買|か}いものをします。{店|みせ}は{家|いえ}から{歩|ある}いて{十分|じゅっぷん}です。{米|こめ}、にく、やさい、ぎゅうにゅう。{紙|かみ}に{書|か}いて{行|い}きますが、{毎回|まいかい}{何|なに}かわすれます。{今週|こんしゅう}は{一万円|いちまんえん}{近|ちか}く{買|か}いました。{帰|かえ}り{道|みち}は{風|かぜ}が{強|つよ}くて、ふくろが{切|き}れそうでした。
+At the weekend I shop for the whole week. The shop is ten minutes' walk from home. Rice, meat, vegetables, milk. I write a list before I go, but every time I forget something. This week I bought nearly ten thousand yen's worth. On the way back the wind was strong and the bag nearly tore.
+黒
+My mother's voice
+{母|はは}の{声|こえ}は{明|あか}るいです。{毎朝|まいあさ}、{歌|うた}を{歌|うた}いながら{朝食|ちょうしょく}を{作|つく}ります。{電話|でんわ}の{声|こえ}は{少|すこ}し{高|たか}くなります。{子|こ}どもの{時|とき}、{夜|よる}は{母|はは}が{本|ほん}を{読|よ}んでくれました。{今|いま}も{目|め}をとじると、その{声|こえ}が{聞|き}こえます。{来週|らいしゅう}、{母|はは}の{家|いえ}に{帰|かえ}ります。
+My mother's voice is bright. Every morning she makes breakfast while singing. On the phone her voice goes a little higher. When I was a child, she read books to me at night. Even now, when I close my eyes, I can hear that voice. Next week I am going back to my mother's house.
+黒
+Running since spring
+{春|はる}から{公園|こうえん}を{走|はし}っています。{毎朝|まいあさ}{六時|ろくじ}、{二|に}キロのコースを{三回|さんかい}{走|はし}ります。{走|はし}る{友|とも}だちもできました。{名前|なまえ}は{知|し}りませんが、{会|あ}うと{頭|あたま}を{下|さ}げます。{風|かぜ}の{色|いろ}が{毎日|まいにち}ちがうように{思|おも}います。{体|からだ}が{細|ほそ}くなって、{心|こころ}も{楽|らく}になりました。
+I have been running in the park since spring. Every morning at six I run the two-kilometre course three times. I have made running friends too. I don't know their names, but we nod when we meet. The colour of the wind seems different every day. My body has got slimmer and my mind easier.
+黒
+Evenings at home
+{夜|よる}{八時|はちじ}に{家|いえ}に{帰|かえ}ります。{戸|と}をあけると、{室内|しつない}はまっくらです。{電気|でんき}をつけて、{楽|たの}しい{音楽|おんがく}をかけます。{今夜|こんや}は{何|なに}を{作|つく}ろうかと{考|かんが}えます。{食後|しょくご}は{一時間|いちじかん}{本|ほん}を{読|よ}みます。{読|よ}みながら、{頭|あたま}の{中|なか}で{明日|あした}の{計画|けいかく}を{立|た}てます。{一日|いちにち}で{一番|いちばん}{楽|らく}な{時間|じかん}です。
+I get home at eight in the evening. When I open the door, it is pitch dark inside. I turn on the light and put on cheerful music. I think about what to cook tonight. After dinner I read for an hour. While reading, I make tomorrow's plan in my head. It is the most relaxed time of the day.
+黒
+A lesson about light
+{理科|りか}の{時間|じかん}に{光|ひかり}について{学|まな}びました。{光|ひかり}は{線|せん}のように、まっすぐ{走|はし}ります。{水|みず}に{入|はい}ると、{少|すこ}しまがります。{先生|せんせい}が{紙|かみ}に{図|ず}を{書|か}いて、「なぜでしょう。」と{聞|き}きました。だれも{答|こた}えられません。{家|いえ}に{帰|かえ}ってから、{科学|かがく}の{本|ほん}を{買|か}って{読|よ}みました。
+In science class we learned about light. Light travels straight, like a line. When it enters water, it bends a little. The teacher drew a diagram on paper and asked, "Why is that?" Nobody could answer. After I got home, I bought a science book and read it.
+黒
+An old song
+{古|ふる}い{歌|うた}を{一|ひと}つ{知|し}っています。{母|はは}の{母|はは}が{歌|うた}っていた{歌|うた}です。{春|はる}の{谷|たに}に{風|かぜ}が{通|とお}って、{花|はな}がさく、という{歌|うた}です。{歌|うた}うと、{行|い}ったことのない{谷|たに}が{目|め}の{前|まえ}に{見|み}えます。{友|とも}だちに{教|おし}えたら、{同|おな}じ{歌|うた}を{知|し}っていました。{古|ふる}い{歌|うた}は{長|なが}く{生|い}きます。
+I know one old song. It is a song my mother's mother used to sing. It tells of wind passing through a valley in spring and flowers blooming. When I sing it, a valley I have never been to appears before my eyes. When I taught it to a friend, they knew the same song. Old songs live long.
+黒
+Buying books
+{本|ほん}を{買|か}うのが{楽|たの}しみです。{毎月|まいつき}{一万円|いちまんえん}までときめています。{店|みせ}に{入|はい}ると、まず{新|あたら}しい{本|ほん}の{台|だい}を{見|み}ます。{色|いろ}のきれいな{本|ほん}、{太|ふと}い{本|ほん}、{細|ほそ}い{本|ほん}。{手|て}に{合|あ}う{本|ほん}は、{読|よ}む{前|まえ}から{分|わ}かります。{今日|きょう}は{三|さん}さつ{買|か}って、{紙|かみ}のふくろに{入|い}れてもらいました。
+Buying books is my pleasure. I have set a limit of ten thousand yen a month. When I go into the shop, I first look at the table of new books. Books in lovely colours, thick books, thin books. A book that fits your hand, you know before you read it. Today I bought three and had them put in a paper bag.
+黒
+Maths homework
+{算数|さんすう}のしゅくだいです。「{丸|まる}い{紙|かみ}を{四|よっ}つに{切|き}ると、{一|ひと}つは{何分|なんぶん}の{一|いち}？」{子|こ}どもは{頭|あたま}をかかえています。{親|おや}は{答|こた}えを{言|い}いません。ピザの{図|ず}を{書|か}きました。「{四分|よんぶん}の{一|いち}！」{元気|げんき}な{声|こえ}が{出|で}ました。{計算|けいさん}は{楽|たの}しい、と{思|おも}ってくれたらいいです。
+It is maths homework. "If you cut a round piece of paper into four, what fraction is one piece?" The child is holding his head. The parent doesn't give the answer. They drew a pizza. "A quarter!" came the lively voice. I hope he comes to think sums are fun.
+黒
+The south wind
+{南|みなみ}から{風|かぜ}がふくと、{春|はる}です。{門|もん}の{前|まえ}の{木|き}に{花|はな}がさきます。{黒|くろ}いコートをしまって、{明|あか}るい{色|いろ}のシャツを{出|だ}します。{公園|こうえん}では{親子|おやこ}が{走|はし}り{回|まわ}っています。{毎年|まいとし}{同|おな}じなのに、{毎年|まいとし}{新|あたら}しい{気|き}もちになります。{友|とも}だちに{手紙|てがみ}を{書|か}きたくなりました。
+When the wind blows from the south, it is spring. The tree in front of the gate comes into flower. I put away the black coat and take out shirts in bright colours. In the park parents and children are running about. It is the same every year, and yet every year it feels new. It made me want to write a letter to a friend.
+黒
+My new room
+{新|あたら}しいへやは{南|みなみ}むきで、{光|ひかり}がよく{入|はい}ります。{広|ひろ}くはありませんが、{丸|まる}いテーブルと{本|ほん}だながあります。{戸|と}は{古|ふる}くて、あけると{音|おと}がします。{店|みせ}も{公園|こうえん}も{近|ちか}いです。{夜|よる}は{電車|でんしゃ}の{音|おと}が{少|すこ}し{聞|き}こえます。{友|とも}だちが{来|く}る{日|ひ}を{楽|たの}しみにしています。
+My new room faces south and gets plenty of light. It isn't big, but it has a round table and a bookshelf. The door is old and creaks when you open it. The shops and the park are both close. At night I can faintly hear the trains. I am looking forward to the day friends come over.
+矢
+My family
+うちは{五人|ごにん}です。{父|ちち}、{母|はは}、{兄|あに}、{妹|いもうと}、そしてわたしです。{父|ちち}は{魚|さかな}をつるのがすきで、{日曜日|にちようび}は{海|うみ}に{行|い}きます。{母|はは}は{絵|え}を{教|おし}えています。{兄|あに}は{東京|とうきょう}の{会社|かいしゃ}にいて、{遠|とお}いのであまり{帰|かえ}りません。{妹|いもうと}は{十六才|じゅうろくさい}の{高校生|こうこうせい}です。{冬|ふゆ}は{毎年|まいとし}、みんなで{同|おな}じ{寺|てら}に{行|い}きます。
+There are five of us. Father, mother, older brother, younger sister, and me. My father likes fishing and goes to the sea on Sundays. My mother teaches painting. My brother works at a company in Tokyo and, being far away, rarely comes home. My sister is a sixteen-year-old high school student. Every winter we all go to the same temple.
+矢
+The four seasons
+{春|はる}は{花|はな}、{夏|なつ}は{海|うみ}、{秋|あき}は{月|つき}、{冬|ふゆ}は{雪|ゆき}。{日本|にほん}では{四|よっ}つのきせつをこう{言|い}います。{春|はる}は{鳥|とり}が{鳴|な}いて、{夏|なつ}は{雲|くも}が{高|たか}くなります。{秋|あき}は{空|そら}が{晴|は}れて、{星|ほし}がよく{見|み}えます。{冬|ふゆ}は{茶|ちゃ}をのみながら{雪|ゆき}を{見|み}ます。どのきせつにも{楽|たの}しみがあります。
+Spring is flowers, summer the sea, autumn the moon, winter snow. That is how the four seasons are described in Japan. In spring the birds sing, and in summer the clouds rise high. In autumn the sky clears and the stars are easy to see. In winter you watch the snow while drinking tea. Every season has its pleasures.
+矢
+Lunch near the office
+{昼|ひる}ごはんは{会社|かいしゃ}の{近|ちか}くの{店|みせ}で{食|た}べます。{月曜日|げつようび}は{魚|さかな}、{火曜日|かようび}は{牛肉|ぎゅうにく}、{水曜日|すいようび}は{鳥肉|とりにく}です。{麦茶|むぎちゃ}は{何回|なんかい}のんでもただです。{店|みせ}の{人|ひと}は{顔|かお}をおぼえていて、「{今日|きょう}は{魚|さかな}ですね。」と{言|い}います。{昼|ひる}の{一時間|いちじかん}は{早|はや}いです。
+I eat lunch at a place near the office. Monday is fish, Tuesday beef, Wednesday chicken. Barley tea is free however many times you refill. The owner remembers faces and says, "Fish today, isn't it?" The lunch hour goes fast.
+矢
+A letter from my brother
+{弟|おとうと}から{手紙|てがみ}が{来|き}ました。{今|いま}、{船|ふね}の{上|うえ}で{書|か}いているそうです。「{海|うみ}は{広|ひろ}くて、{夜|よる}は{星|ほし}が{近|ちか}く{見|み}えます。{昼|ひる}は{白|しろ}い{鳥|とり}が{船|ふね}についてきます。{魚|さかな}は{毎日|まいにち}{食|た}べられます。」{絵|え}も{入|はい}っていました。{岩|いわ}の{多|おお}い{小|ちい}さいしまの{絵|え}です。{弟|おとうと}の{顔|かお}が{見|み}たくなりました。
+A letter came from my younger brother. He says he is writing it on board a ship. "The sea is wide, and at night the stars look close. By day white birds follow the ship. I can eat fish every day." There was a drawing in it too: a small rocky island. It made me want to see my brother's face.
+矢
+A snowy day
+{朝|あさ}、{外|そと}は{雪|ゆき}でした。{電車|でんしゃ}もバスも{止|と}まっています。{会社|かいしゃ}に{電話|でんわ}して、{家|いえ}にいることにしました。{姉|あね}と{妹|いもうと}は{雪|ゆき}で{丸|まる}い{顔|かお}の{人形|にんぎょう}を{作|つく}りました。{目|め}は{黒|くろ}い{石|いし}、{毛|け}は{草|くさ}です。{昼|ひる}には{晴|は}れて、{雪|ゆき}が{光|ひか}りました。{茶|ちゃ}をのみながら、{弱|よわ}い{冬|ふゆ}の{日|ひ}を{楽|たの}しみました。
+In the morning it was snowing outside. The trains and buses have stopped. I phoned the office and decided to stay home. My sisters made a round-faced figure out of snow. The eyes are black stones and the hair is grass. By noon it cleared and the snow shone. Drinking tea, I enjoyed the weak winter sun.
+矢
+The temple pond
+{寺|てら}の{池|いけ}に{黄色|きいろ}い{魚|さかな}がいます。{角|かど}の{岩|いわ}の{下|した}が{家|いえ}のようです。{晴|は}れた{日|ひ}は{水|みず}の{上|うえ}に{出|で}てきて、{雲|くも}を{見|み}ています。{鳥|とり}が{来|く}ると、{早|はや}く{下|した}に{入|はい}ります。{寺|てら}の{人|ひと}は{百才|ひゃくさい}だと{言|い}いますが、{本当|ほんとう}かどうか{知|し}りません。{秋|あき}、{池|いけ}に{赤|あか}いはがおちると、{絵|え}のようです。
+There is a yellow fish in the temple pond. Its home seems to be under the rock in the corner. On sunny days it comes up to the surface and watches the clouds. When a bird comes, it quickly goes down below. The temple people say it is a hundred years old, but I don't know if that's true. In autumn, when red leaves fall on the pond, it looks like a painting.
+矢
+My sister and the horse
+{姉|あね}は{馬|うま}がすきです。{毎週|まいしゅう}{日曜日|にちようび}、{遠|とお}くの{里|さと}まで{馬|うま}に{会|あ}いに{行|い}きます。{馬|うま}は{姉|あね}の{足音|あしおと}を{聞|き}くと、{鳴|な}いて{顔|かお}を{出|だ}します。{毛|け}は{茶色|ちゃいろ}で、{目|め}は{黒|くろ}くて{大|おお}きいです。{姉|あね}は{麦|むぎ}をやって、{首|くび}をなでます。「{馬|うま}は{人|ひと}の{心|こころ}が{分|わ}かる。」と{姉|あね}は{言|い}います。
+My older sister loves horses. Every Sunday she goes to a distant village to see a horse. When the horse hears her footsteps, it whinnies and puts its head out. Its coat is brown and its eyes are big and black. She feeds it barley and strokes its neck. "Horses understand people's hearts," she says.
+矢
+Learning archery
+{弓道|きゅうどう}をはじめました。{弓|ゆみ}は{長|なが}くて、{引|ひ}くのに{力|ちから}がいります。{矢|や}は{遠|とお}くの{丸|まる}いまとに{当|あ}てます。{先生|せんせい}は「{当|あ}てようと{思|おも}わないで、{正|ただ}しい{形|かたち}を{考|かんが}えなさい。」と{言|い}います。{心|こころ}が{弱|よわ}いと、{矢|や}も{弱|よわ}くなります。{半年|はんとし}で、やっと{一本|いっぽん}{当|あ}たりました。
+I have started Japanese archery. The bow is long and takes strength to draw. You aim the arrow at a round target far away. The teacher says, "Don't think about hitting it. Think about the correct form." When the mind is weak, the arrow is weak too. After half a year, one arrow finally hit.
+矢
+The steam train
+{日曜日|にちようび}に{父|ちち}と{汽車|きしゃ}にのりました。{黒|くろ}い{汽車|きしゃ}は{大|おお}きい{音|おと}で{鳴|な}いて、{白|しろ}い{雲|くも}のようなけむりを{出|だ}します。{谷|たに}を{通|とお}って、{川|かわ}をわたって、{里|さと}まで{一時間|いちじかん}{走|はし}ります。{父|ちち}は{子|こ}どもの{時|とき}、{毎日|まいにち}これで{学校|がっこう}に{通|かよ}ったそうです。{父|ちち}の{顔|かお}が{少年|しょうねん}のように{見|み}えました。
+On Sunday I rode a steam train with my father. The black engine whistles loudly and puffs out smoke like white clouds. It runs through a valley and across a river, an hour to the village. My father says he took this train to school every day as a child. His face looked like a boy's.
+矢
+A Wednesday off
+{今日|きょう}は{水曜日|すいようび}ですが、{休|やす}みです。{昼|ひる}まで{何|なに}もしませんでした。{午後|ごご}、{兄|あに}が{来|き}て、{牛肉|ぎゅうにく}と{黄色|きいろ}い{花|はな}をもってきてくれました。{二人|ふたり}で{肉|にく}をやいて、{麦茶|むぎちゃ}をのみました。{兄|あに}は{絵|え}がうまくて、{十分|じゅっぷん}でわたしの{顔|かお}を{書|か}きました。{鳥|とり}が{鳴|な}く{夕方|ゆうがた}、{兄|あに}は{帰|かえ}って{行|い}きました。
+Today is Wednesday, but I have the day off. I did nothing until noon. In the afternoon my older brother came, bringing beef and yellow flowers. The two of us grilled the meat and drank barley tea. My brother is good at drawing and sketched my face in ten minutes. In the evening, as the birds sang, he went home.
+# Batch 4: 100 texts for Grades 3 to 6, in steps inside each grade.
+使
+The all-hands meeting
+{今度|こんど}の{金曜日|きんようび}に{全体|ぜんたい}{会|かい}ぎがあります。{主|おも}な{題|だい}は{来期|らいき}の{予定|よてい}です。{部長|ぶちょう}が{新|あたら}しい{作業|さぎょう}の{進|すす}め{方|かた}を{発表|はっぴょう}します。{反対|はんたい}の{意見|いけん}がある{人|ひと}は、その{場|ば}で{言|い}ってください。{全員|ぜんいん}で{決|き}めることが{大事|だいじ}です。
+This Friday there is an all-hands meeting. The main topic is the plan for next term. The department head will present a new way of working. If you disagree, please say so there and then. What matters is that we all decide together.
+使
+At the zoo
+{日曜日|にちようび}に{動物園|どうぶつえん}に{行|い}きました。{人気|にんき}があるのはパンダです。{体重|たいじゅう}は{百|ひゃく}キロをこえます。{係|かかり}の{人|ひと}が{竹|たけ}を{持|も}って{来|く}ると、すぐに{手|て}を{出|だ}します。{子|こ}どもたちは{感動|かんどう}して、{大|おお}きい{声|こえ}を{出|だ}しました。{帰|かえ}りに{動物|どうぶつ}の{本|ほん}を{買|か}いました。{次|つぎ}はキリンをゆっくり{見|み}たいです。
+On Sunday I went to the zoo. The popular one is the panda. It weighs over a hundred kilos. When the keeper brings bamboo, it reaches out at once. The children were thrilled and cried out. On the way home I bought a book about animals. Next time I want to take my time with the giraffes.
+使
+Planning a trip to Kyoto
+{来月|らいげつ}、{京都|きょうと}に{行|い}く{予定|よてい}です。{世界|せかい}から{多|おお}くの{人|ひと}が{集|あつ}まる{所|ところ}です。{古|ふる}い{寺|てら}や{日本|にほん}の{文化|ぶんか}を{見物|けんぶつ}します。{平日|へいじつ}に{行|い}けば、{人|ひと}は{少|すく}ないでしょう。{安|やす}い{所|ところ}に{三日間|みっかかん}とまります。{地図|ちず}で{場所|ばしょ}を{調|しら}べて、{行|い}く{道|みち}を{決|き}めました。
+Next month I plan to go to Kyoto. It is a place where people gather from all over the world. I will see old temples and Japanese culture. If I go on a weekday, there should be fewer people. I will stay three days somewhere cheap. I looked up the places on a map and decided my route.
+使
+The shop assistant
+{近所|きんじょ}の{店|みせ}の{店員|てんいん}は{感|かん}じのいい{人|ひと}です。{品物|しなもの}のことをよく{知|し}っています。{安|やす}くていい{物|もの}を{聞|き}くと、すぐに{持|も}って{来|き}てくれます。{重|おも}い{物|もの}は{車|くるま}まで{持|も}ってくれます。{今度|こんど}、{新|あたら}しい{食品|しょくひん}が{入|はい}るそうです。{買|か}い{物|もの}が{楽|たの}しくなる{店|みせ}です。
+The assistant at the neighbourhood shop is a pleasant person. He knows the goods well. Ask for something cheap and good and he brings it right away. He carries heavy things to the car for you. Apparently new foods are coming in soon. It is a shop that makes shopping fun.
+使
+Three to two
+きのう、サッカーのしあいがありました。{相手|あいて}は{県|けん}で{一番|いちばん}{強|つよ}いチームです。{前半|ぜんはん}は{一対一|いちたいいち}でした。{後半|こうはん}、ボールを{取|と}って{走|はし}り、{全員|ぜんいん}で{前|まえ}に{進|すす}みました。{三対二|さんたいに}で{勝|か}ちました。{勝|か}った{時|とき}の{感動|かんどう}は{今|いま}も{心|こころ}にあります。
+Yesterday there was a football match. The opponents are the strongest team in the prefecture. The first half ended one all. In the second half we won the ball and ran, all of us pushing forward. We won three to two. The thrill of that win is still with me.
+使
+My father in hospital
+{父|ちち}が{一週間|いっしゅうかん}{入院|にゅういん}しました。{院長|いんちょう}{先生|せんせい}は「{安心|あんしん}してください。」と{言|い}いました。{毎日|まいにち}、{会社|かいしゃ}の{後|あと}で{会|あ}いに{行|い}きます。{父|ちち}は{食事|しょくじ}を{全部|ぜんぶ}{食|た}べて、{本|ほん}を{読|よ}んでいます。「{家|いえ}の{事|こと}は{気|き}にしないで。」と{言|い}うと、{父|ちち}は{指|ゆび}で{丸|まる}を{作|つく}りました。{来週|らいしゅう}、{家|いえ}に{帰|かえ}る{予定|よてい}です。
+My father was in hospital for a week. The head doctor said, "Please don't worry." Every day I go to see him after work. He eats all his meals and reads. When I said, "Don't worry about things at home," he made an OK sign with his fingers. He is due home next week.
+使
+Thinking about peace
+{世界|せかい}の{平和|へいわ}について{調|しら}べました。{今|いま}も{多|おお}くの{人|ひと}が{安全|あんぜん}な{場所|ばしょ}を{持|も}てません。{学者|がくしゃ}は「{相手|あいて}の{文化|ぶんか}を{知|し}ることが{第一歩|だいいっぽ}だ。」と{言|い}います。{意見|いけん}が{反対|はんたい}でも、{話|はな}し{合|あ}うことはできます。{自分|じぶん}にできる{事|こと}を{決|き}めて、{実行|じっこう}したいと{思|おも}います。{小|ちい}さい{事|こと}から{世界|せかい}は{動|うご}きます。
+I looked into world peace. Even now many people have no safe place. A scholar says, "Getting to know the other side's culture is the first step." Even when opinions are opposed, people can talk. I want to decide what I can do and do it. The world moves from small things.
+使
+The kitchen
+{台所|だいどころ}は{家|いえ}の{中心|ちゅうしん}です。{食事|しょくじ}の{時間|じかん}になると、{家|いえ}の{全員|ぜんいん}が{集|あつ}まります。{父|ちち}はやさいを{切|き}って、{兄|あに}は{重|おも}いなべを{持|も}ちます。{使|つか}った{物|もの}は{元|もと}の{所|ところ}にもどすと{決|き}めています。{次|つぎ}の{日|ひ}の{予定|よてい}も{台所|だいどころ}で{話|はな}します。{大事|だいじ}な{事|こと}は、いつもここで{決|き}まります。
+The kitchen is the centre of the house. At mealtimes everyone in the house gathers. Father cuts the vegetables and my brother carries the heavy pot. The rule is that things go back where they came from. We talk about the next day's plans in the kitchen too. Important things are always decided here.
+商
+My working day
+{朝|あさ}{六時|ろくじ}に{起|お}きて、{七時|しちじ}に{家|いえ}を{出|で}ます。{電車|でんしゃ}に{三十分|さんじゅっぷん}{乗|の}って、{会社|かいしゃ}に{着|つ}きます。{仕事|しごと}は{九時|くじ}に{始|はじ}まって、{六時|ろくじ}に{終|お}わります。{急|いそ}ぎの{用事|ようじ}がある{日|ひ}は、{帰|かえ}りが{九時|くじ}になります。{自転車|じてんしゃ}で{通|かよ}う{事|こと}も{考|かんが}えています。{運動|うんどう}にもなるからです。
+I get up at six and leave home at seven. I ride the train for thirty minutes and arrive at the company. Work starts at nine and ends at six. On days with something urgent, I get home at nine. I am thinking of commuting by bicycle. It would be exercise too.
+商
+The family doctor
+{家族|かぞく}が{病気|びょうき}の{時|とき}は、{近所|きんじょ}の{医者|いしゃ}に{行|い}きます。{先生|せんせい}は{話|はなし}をよく{聞|き}いて、{体|からだ}を{調|しら}べます。「{三日|みっか}{休|やす}めばよくなります。」と{言|い}われると、{安心|あんしん}します。くすりののみ{方|かた}も{教|おし}えてくれます。{待|ま}つ{時間|じかん}は{長|なが}いですが、{助|たす}かっています。{去年|きょねん}、{妹|いもうと}も{世話|せわ}になりました。
+When someone in the family is ill, we go to the local doctor. He listens carefully and examines you. When he says, "Rest three days and you'll be better," it is reassuring. He explains how to take the medicine too. The wait is long, but he is a great help. Last year my sister was in his care too.
+商
+The small island
+{夏休|なつやす}みに{小|ちい}さい{島|しま}へ{行|い}きました。{船|ふね}に{一時間|いちじかん}{乗|の}ります。{島|しま}に{住|す}んでいるのは{二百人|にひゃくにん}だけです。{海|うみ}は{本当|ほんとう}に{青|あお}くて、{魚|さかな}の{味|あじ}も{全|まった}くちがいます。{島|しま}の{人|ひと}は{親切|しんせつ}で、{道|みち}を{聞|き}くといっしょに{歩|ある}いてくれました。{帰|かえ}る{日|ひ}、{船|ふね}が{見|み}えなくなるまで{手|て}をふってくれました。
+In the summer holidays I went to a small island. You take a boat for an hour. Only two hundred people live there. The sea is truly blue, and the fish tastes completely different. The islanders are kind; when I asked the way, they walked with me. On the day I left, they waved until the boat was out of sight.
+商
+A parcel for my mother
+{母|はは}ににもつを{送|おく}りました。{中|なか}は{茶|ちゃ}と{本|ほん}と{手紙|てがみ}です。{局員|きょくいん}に「{明日|あした}{着|つ}きますか。」と{聞|き}くと、「{急|いそ}ぎなら{明日|あした}の{午前|ごぜん}です。」と{言|い}われました。お{金|かね}は{千二百円|せんにひゃくえん}でした。{次|つぎ}の{日|ひ}、{母|はは}から{電話|でんわ}が{来|き}ました。「{着|つ}いたよ。{手紙|てがみ}を{二回|にかい}{読|よ}んだよ。」{送|おく}ってよかったと{思|おも}いました。
+I sent my mother a parcel. Inside are tea, a book and a letter. I asked the clerk, "Will it arrive tomorrow?" "If it's express, tomorrow morning." It cost 1,200 yen. The next day my mother phoned. "It came. I read the letter twice." I was glad I sent it.
+商
+My sister's research
+{姉|あね}は{大学|だいがく}で{農業|のうぎょう}を{研究|けんきゅう}しています。{強|つよ}い{米|こめ}を{育|そだ}てる{研究|けんきゅう}です。{毎日|まいにち}{田|た}んぼに{出|で}て、{葉|は}の{色|いろ}や{育|そだ}ち{方|かた}を{調|しら}べます。{去年|きょねん}は{病気|びょうき}で{半分|はんぶん}だめになりました。それでも{姉|あね}は「{理由|りゆう}が{分|わ}かれば、{次|つぎ}は{勝|か}てる。」と{言|い}います。{研究|けんきゅう}は{待|ま}つ{仕事|しごと}だそうです。
+My older sister researches agriculture at university. Her research is on growing hardy rice. Every day she goes out to the paddies and checks the colour of the leaves and how they grow. Last year disease ruined half of it. Even so she says, "Once we know why, next time we can win." Research, she says, is a job of waiting.
+商
+New Year at the shrine
+{正月|しょうがつ}に{家族|かぞく}で{神社|じんじゃ}に{行|い}きました。{人|ひと}が{多|おお}くて、{三十分|さんじゅっぷん}{待|ま}ちました。かみさまに{家族|かぞく}の{安全|あんぜん}と{仕事|しごと}の{事|こと}をおねがいしました。おみくじは「{中|ちゅう}きち」でした。{帰|かえ}りにあたたかい{物|もの}を{食|た}べました。{今年|ことし}も{一年|いちねん}が{始|はじ}まります。
+At New Year I went to the shrine with my family. It was crowded and we waited thirty minutes. I prayed for my family's safety and for my work. My fortune slip said "middling luck". On the way back we ate something warm. Another year begins.
+商
+Moving closer to work
+{来月|らいげつ}、{新|あたら}しい{所|ところ}に{住|す}みます。{今|いま}の{家|いえ}は{会社|かいしゃ}から{遠|とお}くて、{電車|でんしゃ}を{二回|にかい}{乗|の}りかえます。{新|あたら}しい{家|いえ}は{歩|ある}いて{十五分|じゅうごふん}です。{家族|かぞく}に{相談|そうだん}して{決|き}めました。{両親|りょうしん}は「{体|からだ}に{気|き}をつけて。」と{言|い}いました。{物|もの}を{送|おく}る{用意|ようい}を{始|はじ}めています。{本|ほん}が{一番|いちばん}{重|おも}いです。
+Next month I move to a new place. My current home is far from work and I change trains twice. The new place is fifteen minutes on foot. I talked it over with my family before deciding. My parents said, "Look after yourself." I have started getting things ready to send. The books are the heaviest.
+商
+After losing
+{妹|いもうと}のチームが{負|ま}けました。{相手|あいて}は{去年|きょねん}{一番|いちばん}になった{学校|がっこう}です。{妹|いもうと}は{終|お}わりまで{走|はし}って、{二回|にかい}ボールを{打|う}ちました。{帰|かえ}り{道|みち}、{何|なに}も{話|はな}しません。{家|いえ}に{着|つ}くと、「{次|つぎ}は{勝|か}つ。{明日|あした}から{朝|あさ}{起|お}きて{走|はし}る。」と{言|い}いました。{負|ま}けた{事|こと}が{妹|いもうと}を{強|つよ}くします。
+My sister's team lost. The opponents were last year's champions. She ran to the very end and hit the ball twice. On the way home she said nothing. When we got home she said, "Next time we win. From tomorrow I'm getting up to run." Losing makes my sister stronger.
+洋
+Waiting at the station
+{駅|えき}の{中央|ちゅうおう}の{出口|でぐち}で{友|とも}だちを{待|ま}ちます。{電車|でんしゃ}は{五分|ごふん}おくれるそうです。{駅前|えきまえ}には{本屋|ほんや}や{薬屋|くすりや}があります。{客|きゃく}が{多|おお}くて、にぎやかです。{三番線|さんばんせん}に{急行|きゅうこう}が{着|つ}きました。{友|とも}だちが{速|はや}く{歩|ある}いて{来|く}るのが{見|み}えました。「{待|ま}った？」「{今|いま}{来|き}た{所|ところ}。」
+I wait for my friend at the central exit of the station. The train is apparently five minutes late. In front of the station there are a bookshop and a chemist. There are many customers and it is lively. The express pulled in at platform three. I could see my friend walking quickly towards me. "Did you wait long?" "I just got here."
+洋
+The port town trip
+{旅行|りょこう}の{計画|けいかく}を{立|た}てるのがすきです。{今年|ことし}は{港|みなと}のある{町|まち}に{行|い}きます。{旅館|りょかん}は{海|うみ}の{近|ちか}くで、{部屋|へや}から{波|なみ}の{音|おと}が{聞|き}こえるそうです。{写真|しゃしん}で{見|み}ると、{橋|はし}も{美|うつく}しいです。{軽|かる}いかばん{一|ひと}つで{出発|しゅっぱつ}します。{旅|たび}は{計画|けいかく}の{時|とき}から{始|はじ}まっています。
+I like making travel plans. This year I am going to a town with a harbour. The inn is near the sea, and they say you can hear the waves from the room. In the photos the bridge is beautiful too. I will set off with one light bag. A journey begins from the planning.
+洋
+Piano practice
+ピアノを{習|なら}って{三年|さんねん}です。{毎日|まいにち}{三十分|さんじゅっぷん}{練習|れんしゅう}します。{短|みじか}い{曲|きょく}は{楽|らく}ですが、{速|はや}い{曲|きょく}は{指|ゆび}が{動|うご}きません。{先生|せんせい}は「{同|おな}じ{所|ところ}を{十回|じゅっかい}。{他|ほか}の{所|ところ}はその{後|あと}。」と{言|い}います。{苦|くる}しい{時|とき}もありますが、{一曲|いっきょく}{終|お}わると{幸|しあわ}せです。{来月|らいげつ}、はじめて{人|ひと}の{前|まえ}でひきます。
+I have been learning the piano for three years. I practise thirty minutes every day. Short pieces are easy, but with fast ones my fingers won't move. My teacher says, "The same passage ten times. The rest after that." It is hard at times, but finishing a piece makes me happy. Next month I play in front of people for the first time.
+洋
+Up the mountain
+{日曜日|にちようび}に{山|やま}に{登|のぼ}りました。{登山口|とざんぐち}から{上|うえ}まで{三時間|さんじかん}です。{道|みち}は{深|ふか}い{森|もり}の{中|なか}を{通|とお}ります。{植物|しょくぶつ}の{名前|なまえ}を{調|しら}べながら{歩|ある}きました。{横|よこ}を{速|はや}い{人|ひと}が{通|とお}りますが、{自分|じぶん}の{速|はや}さを{守|まも}ります。{上|うえ}から{見|み}た{海|うみ}と{岸|きし}は、{写真|しゃしん}より{美|うつく}しかったです。
+On Sunday I climbed a mountain. From the trailhead to the top takes three hours. The path runs through deep forest. I walked while looking up the names of plants. Faster people pass by, but I keep my own pace. The sea and shore seen from the top were more beautiful than any photo.
+洋
+Taking medicine
+{薬|くすり}をのむ{時|とき}は{注意|ちゅうい}がいります。{一日|いちにち}{三回|さんかい}、{食後|しょくご}に{一|ひと}つずつです。{他|ほか}の{薬|くすり}といっしょにのんではいけません。{苦|にが}い{薬|くすり}は{水|みず}を{多|おお}くします。{薬屋|くすりや}の{人|ひと}が{紙|かみ}に{書|か}いて{教|おし}えてくれました。{命|いのち}を{守|まも}る{物|もの}なので、{決|き}まりを{守|まも}ります。{三日|みっか}で{体|からだ}が{軽|かる}くなりました。
+You need care when taking medicine. Three times a day, one after each meal. It must not be taken with other medicines. With bitter medicine I drink more water. The chemist wrote it all down for me. It protects life, so I follow the rules. In three days my body felt lighter.
+洋
+Fixing the roof
+{先週|せんしゅう}の{強|つよ}い{風|かぜ}で、{屋根|やね}が{少|すこ}しこわれました。{雨|あめ}の{日|ひ}に{二階|にかい}の{部屋|へや}に{水|みず}が{落|お}ちます。{近所|きんじょ}の{工事|こうじ}の{人|ひと}に{来|き}てもらいました。{道具|どうぐ}を{持|も}って{屋根|やね}に{登|のぼ}り、{一時間|いちじかん}で{直|なお}しました。「{他|ほか}に{悪|わる}い{所|ところ}はありません。」と{言|い}われて{安心|あんしん}しました。お{金|かね}は{思|おも}ったより{安|やす}かったです。
+Last week's strong wind damaged the roof a little. On rainy days water drips into the upstairs room. I had a local builder come. He climbed onto the roof with his tools and fixed it in an hour. "There's nothing else wrong," he said, which was a relief. It cost less than I expected.
+洋
+The guest from the port
+{夕方|ゆうがた}、{客|きゃく}が{来|き}ました。{父|ちち}の{古|ふる}い{友|とも}だちで、{遠|とお}い{港町|みなとまち}から{来|き}た{人|ひと}です。{母|はは}は{一番|いちばん}いい{部屋|へや}を{用意|ようい}しました。{客|きゃく}は{旅|たび}の{話|はなし}をたくさんしました。{鉄|てつ}の{橋|はし}を{作|つく}る{仕事|しごと}で、{世界中|せかいじゅう}を{回|まわ}ったそうです。{夜|よる}おそくまで{話|はなし}は{終|お}わりません。{次|つぎ}の{朝|あさ}、{客|きゃく}は{頭|あたま}を{下|さ}げて、{駅|えき}に{向|む}かいました。
+In the evening a guest came. He is an old friend of my father's, from a distant port town. My mother prepared the best room. The guest told many travel stories. He went all over the world building iron bridges. The talk went on late into the night. The next morning he bowed and headed for the station.
+洋
+What is happiness
+「{幸福|こうふく}とは{何|なに}か」という{題|だい}で{作文|さくぶん}を{書|か}きました。お{金|かね}が{二倍|にばい}になれば{幸|しあわ}せでしょうか。わたしはそう{思|おも}いません。{家族|かぞく}が{安全|あんぜん}で、{自分|じぶん}の{命|いのち}を{大事|だいじ}にできる{事|こと}。{美|うつく}しい{物|もの}を{見|み}て、{美|うつく}しいと{感|かん}じる{心|こころ}。{苦|くる}しい{時|とき}に{助|たす}け{合|あ}える{相手|あいて}。それが{幸福|こうふく}だと{書|か}きました。
+I wrote an essay titled "What is happiness?" Would twice the money make us happy? I don't think so. A family that is safe, and being able to value your own life. A heart that sees something beautiful and feels it is beautiful. Someone to help and be helped by in hard times. That, I wrote, is happiness.
+寒
+Studying kanji
+{漢字|かんじ}の{勉強|べんきょう}を{毎日|まいにち}しています。{朝|あさ}、{新|あたら}しい{漢字|かんじ}を{八|やっ}つ{手帳|てちょう}に{書|か}きます。{昼休|ひるやす}みに{読|よ}み{方|かた}を{練習|れんしゅう}します。{夜|よる}は{短|みじか}い{文章|ぶんしょう}を{筆|ふで}ペンで{写|うつ}します。{暗|くら}くなると{目|め}がつかれるので、{三十分|さんじゅっぷん}で{終|お}わります。{昔|むかし}の{人|ひと}も{同|おな}じように{学|まな}んだと{思|おも}うと、{力|ちから}が{出|で}ます。
+I study kanji every day. In the morning I write eight new kanji in my notebook. At lunch break I practise the readings. At night I copy a short text with a brush pen. My eyes tire when it gets dark, so I stop after thirty minutes. When I think that people long ago learned the same way, I find the strength.
+寒
+The summer festival
+{夏祭|なつまつ}りの{日|ひ}は{暑|あつ}かったです。{子|こ}どもたちは{列|れつ}を{作|つく}って、{笛|ふえ}に{合|あ}わせて{歩|ある}きます。{氷|こおり}の{店|みせ}や{豆|まめ}の{店|みせ}がならんでいます。{大人|おとな}は{酒|さけ}を{飲|の}んで、{昔|むかし}の{歌|うた}を{歌|うた}います。{暗|くら}くなると、{湖|みずうみ}の{上|うえ}に{花火|はなび}があがりました。{音|おと}が{三秒|さんびょう}おくれて{聞|き}こえました。
+The day of the summer festival was hot. The children form a line and walk in time to the flutes. Stalls selling shaved ice and beans stand in a row. The adults drink sake and sing old songs. When it got dark, fireworks went up over the lake. The sound reached us three seconds late.
+寒
+The bathhouse in winter
+{寒|さむ}い{日|ひ}は{湯|ゆ}に{入|はい}るのが{一番|いちばん}です。{近所|きんじょ}に{昔|むかし}からの{湯屋|ゆや}があります。{服|ふく}を{箱|はこ}に{入|い}れて、あつい{湯|ゆ}に{首|くび}まで{入|はい}ります。{息|いき}が{白|しろ}く{見|み}えます。{体|からだ}が{温|あたた}まると、{鼻歌|はなうた}が{出|で}ます。{帰|かえ}りに{茶|ちゃ}を{飲|の}みました。{冬|ふゆ}の{小|ちい}さい{幸|しあわ}せです。
+On cold days nothing beats a hot bath. There is an old bathhouse in the neighbourhood. I put my clothes in a box and get into the hot water up to my neck. My breath shows white. Once I warm up, I start humming. On the way home I drank tea. A small winter happiness.
+寒
+My vegetable patch
+{庭|にわ}に{小|ちい}さい{畑|はたけ}を{作|つく}りました。{豆|まめ}とトマトを{植|う}えました。{朝|あさ}、{水|みず}をやると、{緑|みどり}の{葉|は}が{光|ひか}ります。{日|ひ}が{当|あ}たる{所|ところ}は{育|そだ}ちが{速|はや}いです。{鳥|とり}に{食|た}べられないように、{板|いた}と{糸|いと}で{守|まも}ります。{夏|なつ}には{皿|さら}いっぱいのやさいが{取|と}れました。{自分|じぶん}で{育|そだ}てた{物|もの}は{味|あじ}がちがいます。
+I made a small vegetable patch in the garden. I planted beans and tomatoes. When I water them in the morning, the green leaves shine. Where the sun reaches, they grow fast. I protect them with boards and string so the birds don't eat them. In summer I picked a plateful of vegetables. What you grow yourself tastes different.
+寒
+The lost notebook
+{駅|えき}で{手帳|てちょう}を{拾|ひろ}いました。{皮|かわ}の{表紙|ひょうし}で、{中|なか}に{予定|よてい}がたくさん{書|か}いてあります。{持|も}ち{主|ぬし}はこまっているでしょう。{駅員|えきいん}に{持|も}って{行|い}きました。{三日後|みっかご}、{知|し}らない{人|ひと}から{礼|れい}の{手紙|てがみ}が{来|き}ました。{美|うつく}しい{字|じ}で「{助|たす}かりました。」と{書|か}いてあります。{心|こころ}が{温|あたた}かくなりました。
+I picked up a notebook at the station. It has a leather cover and is full of appointments. The owner must be in trouble. I took it to the station staff. Three days later a thank-you letter came from a stranger. In beautiful handwriting it said, "You saved me." It warmed my heart.
+寒
+A poem at school
+{学校|がっこう}で{詩|し}を{習|なら}いました。{羊|ひつじ}の{雲|くも}が{緑|みどり}の{坂|さか}を{登|のぼ}っていく、という{短|みじか}い{詩|し}です。{先生|せんせい}は「{声|こえ}に{出|だ}して{読|よ}みましょう。」と{言|い}いました。{二十人|にじゅうにん}の{声|こえ}が{一|ひと}つになります。{詩|し}は{歌|うた}に{近|ちか}いと{感|かん}じました。{家|いえ}で{自分|じぶん}の{詩|し}を{三行|さんぎょう}{書|か}きました。{題|だい}は「{息|いき}」です。
+We learned a poem at school. It is a short one about sheep-clouds climbing a green slope. The teacher said, "Let's read it aloud." Twenty voices become one. I felt that poetry is close to song. At home I wrote three lines of my own. The title is "Breath".
+寒
+Swimming in the lake
+{暑|あつ}い{日|ひ}、{湖|みずうみ}で{泳|およ}ぎました。{水|みず}は{思|おも}ったよりつめたくて、{息|いき}が{止|と}まりそうでした。{岸|きし}から{百|ひゃく}メートル{泳|およ}ぐと、{体|からだ}が{温|あたた}まります。{水|みず}の{中|なか}は{暗|くら}い{緑色|みどりいろ}です。{小|ちい}さい{魚|さかな}が{足|あし}の{横|よこ}を{通|とお}りました。{泳|およ}いだ{後|あと}、{湖|みずうみ}を{見|み}ながら{飲|の}むコーヒーは{一番|いちばん}の{味|あじ}です。
+On a hot day I swam in the lake. The water was colder than I expected and nearly took my breath away. After swimming a hundred metres from the shore, my body warms up. Under the water it is a dark green. A small fish passed beside my leg. Coffee drunk looking at the lake after a swim tastes the best of all.
+寒
+The old house
+{昔|むかし}の{家|いえ}には{太|ふと}い{柱|はしら}がありました。{子|こ}どものせの{高|たか}さを{柱|はしら}に{書|か}いたものです。{冬|ふゆ}は{炭|すみ}で{部屋|へや}を{温|あたた}めました。{庭|にわ}には{荷物|にもつ}を{入|い}れる{小屋|こや}がありました。{暗|くら}い{階|かい}だんは{少|すこ}しこわかったです。{今|いま}、その{家|いえ}はありません。でも{目|め}をとじると、{板|いた}の{音|おと}と{湯|ゆ}の{音|おと}が{聞|き}こえます。
+The old house had a thick pillar. We used to mark the children's heights on it. In winter we warmed the room with charcoal. In the garden there was a shed for storing things. The dark stairs were a little frightening. That house is gone now. But when I close my eyes, I hear the floorboards and the bath water.
+付
+The mayoral election
+{来月|らいげつ}、{市長|しちょう}を{選|えら}ぶ{選挙|せんきょ}があります。{三人|さんにん}が{出|で}ています。{一人|ひとり}は{子|こ}どもの{教育|きょういく}、{一人|ひとり}は{産業|さんぎょう}、もう{一人|ひとり}は{安全|あんぜん}な{町|まち}について{話|はな}しています。{市民|しみん}の{関心|かんしん}は{高|たか}いです。{必|かなら}ず{行|い}こうと{思|おも}います。{自分|じぶん}の{意見|いけん}を{表|あらわ}す{大事|だいじ}な{機会|きかい}だからです。{結果|けっか}は{夜|よる}{十時|じゅうじ}に{分|わ}かります。
+Next month there is an election for mayor. Three people are standing. One talks about children's education, one about industry, and one about a safe town. Citizens are very interested. I will definitely go. It is an important chance to express my opinion. The result will be known at ten at night.
+付
+My first job
+{初|はじ}めての{仕事|しごと}は{食品|しょくひん}{工場|こうじょう}でした。{最初|さいしょ}の{三日間|みっかかん}は{説明|せつめい}を{聞|き}くだけです。{安全|あんぜん}のために{必要|ひつよう}な{事|こと}を{全部|ぜんぶ}{習|なら}います。{四日目|よっかめ}から{先|せん}ぱいの{側|そば}で{作業|さぎょう}を{始|はじ}めました。{不安|ふあん}でしたが、{続|つづ}けるうちに{手|て}が{動|うご}くようになりました。{初|はじ}めてのお{金|かね}で{両親|りょうしん}に{食事|しょくじ}をごちそうしました。
+My first job was at a food factory. The first three days are nothing but explanations. You learn everything needed for safety. From the fourth day I started working beside a senior colleague. I was anxious, but as I kept at it my hands learned the work. With my first pay I treated my parents to a meal.
+付
+A new proposal
+{会議|かいぎ}で{新|あたら}しい{案|あん}を{出|だ}しました。{今|いま}の{方法|ほうほう}を{改|あらた}めて、{時間|じかん}を{半分|はんぶん}にする{案|あん}です。{部長|ぶちょう}は「{利点|りてん}は{分|わ}かるが、{不安|ふあん}な{点|てん}もある。」と{言|い}いました。{反対|はんたい}の{人|ひと}と{最後|さいご}まで{話|はな}し{合|あ}いました。{結果|けっか}、{一|いっ}か{月|げつ}のあいだためす{事|こと}に{決|き}まりました。うまく{行|い}けば、{全社|ぜんしゃ}で{使|つか}います。
+I put forward a new proposal at the meeting. It changes the current method and halves the time. The department head said, "I see the advantages, but some points worry me." I talked it through to the end with those who were against. As a result, it was decided to trial it for a month. If it goes well, the whole company will use it.
+付
+The village well
+{昔|むかし}、この{村|むら}には{井戸|いど}が{一|ひと}つしかありませんでした。{村人|むらびと}は{協力|きょうりょく}して{水|みず}を{分|わ}けました。{争|あらそ}いが{起|お}きないように、{使|つか}う{時間|じかん}を{決|き}めたそうです。{今|いま}はどの{家|いえ}にも{水道|すいどう}があります。でも{井戸|いど}は{残|のこ}っていて、{特別|とくべつ}な{日|ひ}に{使|つか}われます。{水|みず}を{共|とも}に{使|つか}った{時代|じだい}をわすれないためです。
+Long ago this village had only one well. The villagers cooperated and shared the water. To avoid disputes, they set times for using it. Now every house has running water. But the well remains and is used on special days. It is so that the time when water was shared is not forgotten.
+付
+My brother builds a house
+{兄|あに}が{家|いえ}を{建|た}てています。{場所|ばしょ}は{駅|えき}の{北側|きたがわ}で、{買|か}い{物|もの}に{行|い}きやすい{所|ところ}です。{木|き}は{地元|じもと}の{物|もの}を{使|つか}います。{工事|こうじ}は{約|やく}{半年|はんとし}{続|つづ}きます。{変|へん}な{形|かたち}の{部屋|へや}が{一|ひと}つあって、{兄|あに}は「{特別|とくべつ}な{部屋|へや}だ。」と{言|い}います。できたら、{家族|かぞく}{全員|ぜんいん}で{集|あつ}まります。
+My older brother is building a house. It is on the north side of the station, handy for shopping. He is using local timber. The work will go on for about half a year. There is one oddly shaped room, and my brother says, "It's a special room." When it is finished, the whole family will gather there.
+付
+An article about the sea
+{昨日|きのう}の{新聞|しんぶん}に{特|とく}に{気|き}になる{記事|きじ}がありました。{海|うみ}のごみが{魚|さかな}に{害|がい}を{加|くわ}えているという{記事|きじ}です。{最近|さいきん}、ごみは{以前|いぜん}の{二倍|にばい}になったそうです。{国|くに}は{法|ほう}を{改|あらた}める{必要|ひつよう}があると{書|か}いてありました。{自分|じぶん}にできる{事|こと}は{何|なに}かを{考|かんが}えました。まず、{買|か}い{物|もの}の{時|とき}にふくろを{求|もと}めない{事|こと}から{始|はじ}めます。
+In yesterday's paper there was an article that caught my attention. It said rubbish in the sea is harming fish. Recently the rubbish has apparently doubled. It said the country needs to change the law. I thought about what I can do. First, I will start by not asking for a bag when I shop.
+周
+The English exam
+{来週|らいしゅう}、{英語|えいご}の{試験|しけん}があります。{毎日|まいにち}{二時間|にじかん}{勉強|べんきょう}していますが、{単語|たんご}の{量|りょう}が{多|おお}くて{不安|ふあん}です。{友達|ともだち}は「{例文|れいぶん}でおぼえるといいよ。」と{教|おし}えてくれました。{試|ため}してみると、{前|まえ}より{頭|あたま}に{残|のこ}ります。{失敗|しっぱい}しても、{良|よ}い{勉強|べんきょう}になります。{結果|けっか}より、{続|つづ}けた{事|こと}を{記録|きろく}に{残|のこ}したいです。
+Next week I have an English exam. I study two hours every day, but the amount of vocabulary worries me. A friend told me, "Learn it through example sentences." When I tried, it stuck better than before. Even if I fail, it will be good study. More than the result, I want a record that I kept going.
+周
+Forty years of work
+{父|ちち}は{四十年|よんじゅうねん}{働|はたら}きました。{最初|さいしょ}は{工場|こうじょう}で、{後|あと}に{管理|かんり}の{仕事|しごと}に{変|か}わりました。{失敗|しっぱい}も{多|おお}かったと{言|い}います。「{完全|かんぜん}な{人|ひと}はいない。{大事|だいじ}なのは、{失敗|しっぱい}を{記録|きろく}して、{次|つぎ}に{伝|つた}える{事|こと}だ。」{今月|こんげつ}の{末|すえ}、{父|ちち}は{会社|かいしゃ}を{去|さ}ります。{家族|かぞく}で{会|かい}を{開|ひら}く{予定|よてい}です。
+My father worked for forty years. First in the factory, later moving to management. He says he made many mistakes. "Nobody is perfect. What matters is to record your failures and pass them on." At the end of this month he leaves the company. The family plans to hold a gathering.
+周
+A walk by the sea
+{天候|てんこう}が{良|よ}いので、{海辺|うみべ}を{歩|ある}きました。{松|まつ}の{林|はやし}が{続|つづ}いて、{景色|けしき}がすばらしいです。{低|ひく}い{空|そら}を{鳥|とり}が{飛|と}んでいます。{観光客|かんこうきゃく}も{多|おお}く、{英語|えいご}も{聞|き}こえます。{一周|いっしゅう}{約|やく}{五|ご}キロです。{週末|しゅうまつ}は{必|かなら}ず{歩|ある}くと{決|き}めています。{満足|まんぞく}して{家|いえ}に{帰|かえ}りました。
+The weather was good, so I walked along the seashore. The pine woods go on and on, and the view is wonderful. Birds fly low in the sky. There are many tourists and I can hear English too. One lap is about five kilometres. I have decided to walk every weekend without fail. I went home satisfied.
+周
+Morning glory diary
+{夏休|なつやす}みに{朝顔|あさがお}を{観察|かんさつ}しました。{種|たね}を{植|う}えて、{毎朝|まいあさ}{同|おな}じ{時間|じかん}に{記録|きろく}します。{五日目|いつかめ}に{葉|は}が{出|で}ました。{天候|てんこう}と{高|たか}さの{関係|かんけい}を{表|ひょう}にしました。{最後|さいご}に{花|はな}が{十二|じゅうに}{開|ひら}きました。{観察|かんさつ}を{続|つづ}けると、{小|ちい}さな{変化|へんか}が{楽|たの}しみになります。
+In the summer holidays I observed morning glories. I planted the seeds and recorded at the same time each morning. On the fifth day leaves came out. I made a table relating the weather to the height. In the end twelve flowers opened. When you keep observing, small changes become something to look forward to.
+周
+The city marathon
+{市|し}のマラソン{大会|たいかい}に{参加|さんか}しました。{競争|きょうそう}は{好|す}きではありませんが、{自分|じぶん}を{試|ため}したかったのです。{最初|さいしょ}は{良|よ}かったのに、{後半|こうはん}は{足|あし}が{動|うご}きません。{周|まわ}りの{人|ひと}の{声|こえ}に{助|たす}けられました。{記録|きろく}は{四時間|よじかん}{五十分|ごじゅっぷん}。{完走|かんそう}できて{満足|まんぞく}です。{来年|らいねん}は{三十分|さんじゅっぷん}{速|はや}くなるのが{望|のぞ}みです。
+I took part in the city marathon. I don't like competing, but I wanted to test myself. It started well, but in the second half my legs wouldn't move. The voices of the people around me carried me. My time was four hours fifty minutes. I am satisfied that I finished. My hope is to be thirty minutes faster next year.
+周
+Grandmother's stories
+おばあさんは{昔|むかし}の{話|はなし}を{伝|つた}えるのが{好|す}きです。{戦争|せんそう}の{時代|じだい}、{食|た}べ{物|もの}が{不足|ふそく}して、{家族|かぞく}で{協力|きょうりょく}した{事|こと}。{兵隊|へいたい}に{行|い}った{兄|あに}を{失|うしな}った{事|こと}。「{平和|へいわ}は{自然|しぜん}に{続|つづ}く{物|もの}ではないよ。」と{言|い}います。わたしはその{話|はなし}を{録音|ろくおん}しました。{次|つぎ}の{世代|せだい}に{残|のこ}すためです。
+My grandmother likes passing on stories of the past. How in wartime food was short and the family pulled together. How she lost her older brother, who went as a soldier. "Peace is not something that continues by itself," she says. I recorded her stories. It is to leave them for the next generation.
+街
+Graduation
+{三月|さんがつ}、{大学|だいがく}を{卒業|そつぎょう}します。{四年間|よねんかん}は{本当|ほんとう}に{速|はや}かったです。{仲間|なかま}と{笑|わら}った{日|ひ}、{試験|しけん}で{苦|くる}しんだ{日|ひ}を{覚|おぼ}えています。{卒業式|そつぎょうしき}の{後|あと}、{先生|せんせい}に{花束|はなたば}をおくります。{四月|しがつ}からはそれぞれ{別|べつ}の{街|まち}で{働|はたら}きます。「{十年後|じゅうねんご}に{必|かなら}ず{会|あ}おう。」と{約束|やくそく}しました。{未来|みらい}に{希望|きぼう}を{持|も}っています。
+In March I graduate from university. The four years went really fast. I remember the days I laughed with friends and the days I struggled with exams. After the ceremony we will give our teacher a bouquet. From April we each work in a different town. "Let's meet in ten years, without fail," we promised. I have hope for the future.
+街
+Three things for my health
+{健康|けんこう}のために{努力|どりょく}している{事|こと}が{三|みっ}つあります。{第一|だいいち}に、{毎朝|まいあさ}{冷|つめ}たい{水|みず}を{一|いっ}ぱい{飲|の}みます。{第二|だいに}に、{栄養|えいよう}を{考|かんが}えて{食事|しょくじ}を{作|つく}ります。{第三|だいさん}に、{夜|よる}は{静|しず}かに{本|ほん}を{読|よ}みます。{完全|かんぜん}には{守|まも}れませんが、{続|つづ}ける{事|こと}が{大切|たいせつ}です。{老後|ろうご}も{元気|げんき}で{旅行|りょこう}するのが{願|ねが}いです。
+There are three things I make an effort with for my health. First, every morning I drink a glass of cold water. Second, I cook with nutrition in mind. Third, at night I read quietly. I can't keep to it perfectly, but what matters is continuing. My wish is to travel in good health in old age too.
+街
+The castle town
+{週末|しゅうまつ}、{城|しろ}のある{街|まち}を{散歩|さんぽ}しました。{城|しろ}は{四百年|よんひゃくねん}{前|まえ}に{建|た}てられました。{固|かた}い{石|いし}と{静|しず}かな{水|みず}が{美|うつく}しいです。{博物館|はくぶつかん}で{昔|むかし}の{道具|どうぐ}を{見|み}ました。{香|かお}りのいい{茶|ちゃ}を{飲|の}んで{休|やす}みました。{街|まち}の{老人|ろうじん}が{昔話|むかしばなし}を{聞|き}かせてくれました。{便利|べんり}ではありませんが、{心|こころ}に{残|のこ}る{街|まち}です。
+At the weekend I strolled through a castle town. The castle was built four hundred years ago. The hard stone and still water are beautiful. In the museum I saw tools from long ago. I rested over a fragrant tea. An old man of the town told me old tales. It is not convenient, but it is a town that stays with you.
+街
+Leaving my job
+{五年間|ごねんかん}{働|はたら}いた{会社|かいしゃ}を{辞|や}めます。{給料|きゅうりょう}は{良|よ}かったのですが、{自分|じぶん}の{希望|きぼう}とはちがう{仕事|しごと}でした。{上司|じょうし}は{残念|ざんねん}がりましたが、{最後|さいご}は{笑|わら}って{送|おく}ってくれました。{来月|らいげつ}から{児童館|じどうかん}で{働|はたら}きます。{子|こ}どもの{成長|せいちょう}を{側|そば}で{見|み}る{仕事|しごと}です。{不安|ふあん}より{希望|きぼう}の{方|ほう}が{大|おお}きいです。
+I am leaving the company where I worked for five years. The pay was good, but it wasn't the work I hoped for. My boss was sorry, but in the end saw me off with a smile. From next month I work at a children's centre. It is a job of watching children grow, close up. My hope is bigger than my worry.
+街
+The reading promise
+{友達|ともだち}と{約束|やくそく}をしました。{毎月|まいつき}{一|いっ}さつ{同|おな}じ{本|ほん}を{読|よ}んで、{月末|げつまつ}に{感想|かんそう}を{話|はな}し{合|あ}います。{今月|こんげつ}は{愛|あい}についての{本|ほん}です。{友達|ともだち}は「{愛|あい}は{努力|どりょく}だ。」と{言|い}い、わたしは「{自然|しぜん}な{気持|きも}ちだ。」と{言|い}いました。{意見|いけん}は{別|べつ}でも、{仲|なか}は{良|よ}いです。{一人|ひとり}で{読|よ}むより{覚|おぼ}えている{事|こと}が{多|おお}いです。
+I made a promise with a friend. Every month we read the same book and at the end of the month talk over what we thought. This month's book is about love. My friend said, "Love is effort," and I said, "It is a natural feeling." Our opinions differ, but we get on well. I remember more than when I read alone.
+街
+A week without my phone
+{便利|べんり}な{物|もの}が{多|おお}い{時代|じだい}です。スマホで{買|か}い{物|もの}も{予約|よやく}もできます。でも{便利|べんり}になると、{覚|おぼ}える{努力|どりょく}をしなくなります。{電話|でんわ}{番号|ばんごう}も{道順|みちじゅん}も{覚|おぼ}えていません。{一週間|いっしゅうかん}、スマホを{使|つか}わない{生活|せいかつ}を{試|ため}しました。{最初|さいしょ}は{不便|ふべん}でしたが、{静|しず}かな{時間|じかん}がふえました。{欠|か}けていた{物|もの}に{気付|きづ}きました。
+This is an age of convenient things. With a smartphone you can shop and make bookings. But when things get convenient, we stop making the effort to remember. I don't remember phone numbers or routes. For one week I tried living without my phone. At first it was inconvenient, but I had more quiet time. I noticed what had been missing.
+栃
+Winter in Okinawa
+{冬|ふゆ}に{沖縄|おきなわ}へ{行|い}きました。{気温|きおん}は{二十度|にじゅうど}で、{海|うみ}は{浅|あさ}くて{青|あお}いです。{漁港|ぎょこう}の{近|ちか}くの{店|みせ}で、{焼|や}いた{魚|さかな}とごはんを{食|た}べました。{塩|しお}だけの{味|あじ}なのに、{特別|とくべつ}においしいです。{夜|よる}は{灯|あか}りの{下|した}で{地元|じもと}の{人|ひと}が{歌|うた}を{合唱|がっしょう}していました。{季節|きせつ}をわすれる{旅|たび}でした。
+In winter I went to Okinawa. It was twenty degrees, and the sea is shallow and blue. At a place near the fishing harbour I ate grilled fish and rice. Seasoned only with salt, yet especially good. At night, under the lamps, local people were singing together. It was a trip that made me forget the season.
+栃
+The first grandchild
+おじいさんに{孫|まご}が{生|う}まれました。{初|はじ}めての{孫|まご}で、{家族|かぞく}みんなで{祝|いわ}いました。{赤飯|せきはん}をたいて、{梅|うめ}の{花|はな}をかざりました。おじいさんは{泣|な}きながら{笑|わら}っています。「{勇気|ゆうき}のある{子|こ}に{育|そだ}ってほしい。」と{言|い}って、{名前|なまえ}を{筆|ふで}で{書|か}きました。{鏡|かがみ}の{前|まえ}で{孫|まご}をだく{練習|れんしゅう}もしています。{家|いえ}の{中|なか}が{明|あか}るくなりました。
+Grandfather has a grandchild. It is his first, and the whole family celebrated. We cooked red rice and put out plum blossom. Grandfather is laughing through his tears. "I hope this child grows up brave," he said, and wrote the name with a brush. He even practises holding the baby in front of the mirror. The house has grown brighter.
+栃
+A borrowed cookbook
+{図書館|としょかん}で{料理|りょうり}の{本|ほん}を{借|か}りました。{季節|きせつ}の{野菜|やさい}を{使|つか}った{百|ひゃく}の{料理|りょうり}が{印刷|いんさつ}されています。{今日|きょう}は{菜の花|なのはな}ととうふの{料理|りょうり}を{作|つく}りました。{塩|しお}を{少|すこ}し{加|くわ}えて、{五分|ごふん}{焼|や}くだけです。{家族|かぞく}は「{店|みせ}の{味|あじ}だ。」と{言|い}ってくれました。{借|か}りた{本|ほん}は{二週間|にしゅうかん}で{返|かえ}します。{次|つぎ}は{梨|なし}のデザートを{試|ため}します。
+I borrowed a cookbook from the library. A hundred dishes using seasonal vegetables are printed in it. Today I made a dish of rape blossoms and tofu. You just add a little salt and cook it for five minutes. My family said, "It tastes like a restaurant." The book goes back in two weeks. Next I will try the pear dessert.
+栃
+A day at the farm
+{牧場|ぼくじょう}に{行|い}きました。{牛|うし}の{群|む}れが{草|くさ}を{食|た}べています。{係|かかり}の{人|ひと}が{機械|きかい}でちちをしぼる{所|ところ}を{見|み}せてくれました。{朝|あさ}{四時|よじ}から{働|はたら}くそうです。{倉|くら}には{冬|ふゆ}のための{草|くさ}が{積|つ}んであります。{子|こ}どもたちは{鹿|しか}や{羊|ひつじ}にえさをやりました。{自然|しぜん}の{中|なか}で{働|はたら}く{人|ひと}の{顔|かお}は{明|あか}るいです。
+I went to a farm. A herd of cows is eating grass. The keeper showed us the milking by machine. They work from four in the morning. In the barn, hay is stacked for winter. The children fed the deer and sheep. The faces of people who work in nature are bright.
+栃
+New Year cards by hand
+{正月|しょうがつ}の{祝|いわ}いの{手紙|てがみ}を{書|か}きました。{今年|ことし}は{印刷|いんさつ}しないで、{一|いち}まいずつ{筆|ふで}で{書|か}きます。{梅|うめ}の{絵|え}をかいて、{短|みじか}い{言葉|ことば}を{加|くわ}えます。{折|お}らないように{注意|ちゅうい}して、{包|つつ}みます。{遠|とお}くに{住|す}む{友達|ともだち}に{三十|さんじゅう}まい{送|おく}りました。{返事|へんじ}が{来|く}るのが{楽|たの}しみです。{手|て}で{書|か}いた{字|じ}には{気持|きも}ちが{残|のこ}ります。
+I wrote my New Year greetings. This year, instead of printing, I write each one with a brush. I draw plum blossom and add a few words. I wrap them, careful not to fold them. I sent thirty to friends who live far away. I look forward to the replies. Feeling stays in handwritten words.
+栃
+The first step
+{駅|えき}で{老人|ろうじん}がたおれました。{周|まわ}りの{人|ひと}は{見|み}ているだけです。{一人|ひとり}の{高校生|こうこうせい}が{勇気|ゆうき}を{出|だ}して{声|こえ}をかけました。それを{聞|き}いて、{何人|なんにん}もが{動|うご}き{始|はじ}めました。{老人|ろうじん}は{無事|ぶじ}でした。{訓練|くんれん}より{大切|たいせつ}なのは、{最初|さいしょ}の{一歩|いっぽ}だと{思|おも}いました。わたしも{次|つぎ}は{動|うご}ける{人|ひと}になりたいです。
+An old man collapsed at the station. The people around just watched. One high school student found the courage to speak to him. Hearing that, several people began to move. The old man was all right. I thought that more important than training is the first step. Next time I want to be someone who moves.
+護
+Rising prices
+{最近|さいきん}、{物価|ぶっか}が{高|たか}くなっています。{食費|しょくひ}は{去年|きょねん}に{比|くら}べて{増|ふ}えました。{税金|ぜいきん}も{高|たか}いままです。{政府|せいふ}は{新|あたら}しい{制度|せいど}を{用意|ようい}していると{報道|ほうどう}されました。{家|いえ}では{支出|ししゅつ}を{確|たし}かめて、{必要|ひつよう}な{物|もの}だけ{買|か}います。{情報|じょうほう}を{集|あつ}めて、{自分|じぶん}で{判断|はんだん}する{事|こと}が{大切|たいせつ}です。
+Prices have been going up lately. Food costs are higher than last year. Taxes stay high too. It was reported that the government is preparing a new scheme. At home we check our spending and buy only what we need. What matters is to gather information and judge for yourself.
+護
+The job interview
+{新|あたら}しい{会社|かいしゃ}の{試験|しけん}を{受|う}けました。{経験|けいけん}と{資格|しかく}について{聞|き}かれました。「{現在|げんざい}の{仕事|しごと}で{得|え}た{物|もの}は{何|なに}ですか。」「{常|つね}に{相手|あいて}の{立場|たちば}で{考|かんが}える{事|こと}です。」{条件|じょうけん}も{確|たし}かめました。{給料|きゅうりょう}は{増|ふ}えますが、{任|まか}される{事|こと}も{増|ふ}えます。{一週間後|いっしゅうかんご}に{結果|けっか}の{報告|ほうこく}が{来|き}ます。{可能性|かのうせい}を{信|しん}じて{待|ま}ちます。
+I had an interview at a new company. I was asked about my experience and qualifications. "What have you gained from your current job?" "Always thinking from the other person's position." I checked the conditions too. The pay goes up, but so does the responsibility. The result comes in a week. I will wait, believing in the possibility.
+護
+Watching over the river
+{自然|しぜん}を{保護|ほご}する{活動|かつどう}に{参加|さんか}しています。{川|かわ}の{状態|じょうたい}を{毎月|まいつき}{検査|けんさ}して、{結果|けっか}を{市|し}に{報告|ほうこく}します。{十年前|じゅうねんまえ}に{比|くら}べて、{魚|さかな}の{数|かず}は{減|へ}りました。{理由|りゆう}は{工場|こうじょう}の{増加|ぞうか}だと{言|い}われています。{新|あたら}しい{決|き}まりが{必要|ひつよう}です。{団体|だんたい}の{仲間|なかま}と{提案|ていあん}をまとめました。{現状|げんじょう}を{変|か}えるには{時間|じかん}がかかります。
+I take part in nature conservation work. Each month we test the state of the river and report the results to the city. Compared with ten years ago, there are fewer fish. The increase in factories is said to be the reason. New rules are needed. With the others in the group I drew up a proposal. Changing the present situation takes time.
+護
+Tomorrow's presentation
+{明日|あした}、{会議|かいぎ}で{資料|しりょう}を{示|しめ}して{説明|せつめい}します。{内容|ないよう}は{営業|えいぎょう}の{現状|げんじょう}と、{来期|らいき}の{目標|もくひょう}です。{数字|すうじ}にまちがいがないか、{三回|さんかい}{確|たし}かめました。{聞|き}かれそうな{事|こと}への{答|こた}えも{用意|ようい}しました。{部長|ぶちょう}は「{一番|いちばん}{言|い}いたい{事|こと}を{最初|さいしょ}に。」と{指導|しどう}してくれました。{過去|かこ}の{失敗|しっぱい}を{再|ふたた}びしないように、{夜|よる}も{練習|れんしゅう}します。
+Tomorrow I present with handouts at the meeting. The content is the current state of sales and next term's targets. I checked the figures three times for mistakes. I prepared answers to likely questions too. The department head coached me: "Say your main point first." So as not to repeat past failures, I will practise tonight as well.
+護
+Three years overseas
+{兄|あに}は{輸出|ゆしゅつ}の{仕事|しごと}で{海外|かいがい}に{三年間|さんねんかん}いました。{国際的|こくさいてき}な{職場|しょくば}で、{五|いつ}つの{国|くに}の{人|ひと}と{働|はたら}いたそうです。{文化|ぶんか}も{考|かんが}え{方|かた}も{独特|どくとく}で、{最初|さいしょ}は{理解|りかい}できない{事|こと}ばかりでした。「でも、{相手|あいて}を{理解|りかい}しようとする{態度|たいど}があれば、{仕事|しごと}は{進|すす}む。」と{兄|あに}は{言|い}います。{帰国|きこく}した{今|いま}も、その{経験|けいけん}が{兄|あに}を{支|ささ}えています。
+My brother spent three years abroad working in exports. In an international workplace, he worked with people from five countries. Their cultures and ways of thinking were distinctive, and at first he understood almost nothing. "But if you have the attitude of trying to understand the other person, the work moves forward," he says. Now that he is back, that experience still supports him.
+護
+The yearly check-up
+{年|ねん}に{一度|いちど}、{健康|けんこう}{検査|けんさ}を{受|う}けます。{体重|たいじゅう}や{血|ち}の{状態|じょうたい}を{調|しら}べます。{今年|ことし}は「{運動|うんどう}が{不足|ふそく}しています。」と{言|い}われました。{医者|いしゃ}の{指示|しじ}で、{毎日|まいにち}{三十分|さんじゅっぷん}{歩|ある}く{事|こと}にしました。{費用|ひよう}は{会社|かいしゃ}が{出|だ}してくれます。{病気|びょうき}を{防|ふせ}ぐ{事|こと}は、{治|なお}す{事|こと}より{楽|らく}です。{検査|けんさ}の{結果|けっか}は{現実|げんじつ}を{示|しめ}す{鏡|かがみ}です。
+Once a year I have a health check. They examine my weight and my blood. This year I was told, "You are not getting enough exercise." On the doctor's instructions I decided to walk thirty minutes every day. The company pays the cost. Preventing illness is easier than curing it. The test results are a mirror that shows reality.
+護
+My father's advice
+{判断|はんだん}にこまった{時|とき}、{父|ちち}の{言葉|ことば}を{思|おも}い{出|だ}します。「{情報|じょうほう}を{集|あつ}めたら、{時間|じかん}を{決|き}めて{決断|けつだん}しなさい。{過|す}ぎた{事|こと}は{変|か}えられないが、{次|つぎ}の{行動|こうどう}は{選|えら}べる。」{転職|てんしょく}の{時|とき}も、この{言葉|ことば}に{支|ささ}えられました。{条件|じょうけん}を{比|くら}べて、{可能|かのう}な{道|みち}を{一|ひと}つ{選|えら}びました。{選|えら}んだ{後|あと}は、{再|ふたた}び{考|かんが}えません。{前|まえ}に{進|すす}むだけです。
+When a decision is hard, I remember my father's words. "Once you've gathered the information, set a time and decide. What's past can't be changed, but you can choose your next action." Those words supported me when I changed jobs too. I compared the conditions and chose one possible path. Having chosen, I don't think it over again. I just go forward.
+護
+Leading a team
+{五人|ごにん}のチームを{任|まか}されました。{各自|かくじ}の{能力|のうりょく}と{性格|せいかく}を{理解|りかい}する{事|こと}から{始|はじ}めました。{毎週|まいしゅう}、{現状|げんじょう}を{報告|ほうこく}し{合|あ}う{時間|じかん}を{設|もう}けました。{問題|もんだい}が{起|お}きたら、すぐに{情報|じょうほう}を{共有|きょうゆう}します。{基本|きほん}は{信|しん}じて{任|まか}せる{事|こと}です。{半年|はんとし}で{営業|えいぎょう}の{数字|すうじ}は{大|おお}きく{増|ふ}えました。{変|か}わったのは{態度|たいど}です。
+I was put in charge of a team of five. I began by understanding each person's abilities and character. I set up a weekly time for reporting to each other. When a problem comes up, we share the information at once. The basic rule is to trust people and leave things to them. In half a year the sales figures rose sharply. What changed was the attitude.
+妻
+The history lesson
+{歴史|れきし}の{授業|じゅぎょう}が{好|す}きです。{教師|きょうし}は{年号|ねんごう}を{覚|おぼ}えさせるより、{原因|げんいん}と{結果|けっか}を{考|かんが}えさせます。「なぜこの{戦争|せんそう}は{起|お}きたのか。」{資料|しりょう}を{読|よ}んで、{自分|じぶん}の{意見|いけん}を{述|の}べます。{過去|かこ}の{人|ひと}の{判断|はんだん}を{評価|ひょうか}するのは{容易|ようい}ではありません。{歴史|れきし}は{現在|げんざい}を{理解|りかい}するための{技術|ぎじゅつ}だと{思|おも}います。
+I like history lessons. Rather than making us memorise dates, the teacher makes us think about cause and effect. "Why did this war break out?" We read the sources and state our own opinions. Judging the decisions of people in the past is not easy. I think history is a skill for understanding the present.
+妻
+Moving abroad
+{来年|らいねん}、{妻|つま}と{海外|かいがい}に{移|うつ}ります。{仕事|しごと}の{都合|つごう}で{三年間|さんねんかん}の{予定|よてい}です。{準備|じゅんび}する{事|こと}は{多|おお}く、{保険|ほけん}や{許可|きょか}の{用紙|ようし}がたくさんあります。{家|いえ}の{物|もの}は{半分|はんぶん}に{減|へ}らして、{残|のこ}りは{実家|じっか}に{置|お}かせてもらいます。{妻|つま}は{現地|げんち}の{言葉|ことば}の{講義|こうぎ}を{受|う}け{始|はじ}めました。{不安|ふあん}は{余|あま}りありません。{久|ひさ}しぶりの{新|あたら}しい{生活|せいかつ}です。
+Next year my wife and I are moving abroad. Because of work, the plan is for three years. There is much to prepare, with many forms for insurance and permits. We will halve our belongings and leave the rest at my parents' home. My wife has started taking classes in the local language. We are not very anxious. It is a new life after a long time.
+妻
+Preventing accidents
+{工場|こうじょう}で{事故|じこ}を{防|ふせ}ぐために、{新|あたら}しい{決|き}まりを{作|つく}りました。{機械|きかい}の{修理|しゅうり}は{資格|しかく}を{持|も}つ{技師|ぎし}だけが{行|おこな}います。{圧力|あつりょく}の{高|たか}い{場所|ばしょ}には{許可|きょか}なく{入|はい}る{事|こと}を{禁止|きんし}します。{責任者|せきにんしゃ}が{毎朝|まいあさ}{確|たし}かめます。{過去|かこ}{五年間|ごねんかん}の{事故|じこ}の{原因|げんいん}を{調|しら}べた{結果|けっか}です。{効果|こうか}はすぐに{現|あらわ}れました。
+To prevent accidents at the factory, we made new rules. Only qualified engineers repair the machines. Entering high-pressure areas without permission is forbidden. The person in charge checks every morning. This is the result of examining the causes of accidents over the past five years. The effect showed at once.
+妻
+My sister's prize
+{妹|いもうと}が{作文|さくぶん}で{賞|しょう}を{受|う}けました。{題|だい}は「{家族|かぞく}の{歴史|れきし}」です。{戦後|せんご}、{苦|くる}しい{中|なか}で{織物|おりもの}の{技術|ぎじゅつ}を{守|まも}ったおばあさんの{話|はなし}です。{評価|ひょうか}の{言葉|ことば}には「{事実|じじつ}を{調|しら}べた{努力|どりょく}と、{素直|すなお}な{文章|ぶんしょう}が{良|よ}い。」とありました。{賞金|しょうきん}の{額|がく}は{小|ちい}さいですが、{妹|いもうと}は{本|ほん}を{買|か}うそうです。{授賞式|じゅしょうしき}には{家族|かぞく}{全員|ぜんいん}で{行|い}きます。
+My younger sister won a prize for an essay. The title is "My family's history". It is the story of our grandmother, who kept the craft of weaving alive through the hard years after the war. The judges' comment read, "The effort put into checking the facts and the honest writing are good." The prize money is small, but she says she will buy books. The whole family is going to the award ceremony.
+妻
+A country that lives by trade
+{日本|にほん}は{貿易|ぼうえき}で{成|な}り{立|た}つ{国|くに}だと{習|なら}いました。{原料|げんりょう}を{輸入|ゆにゅう}して、{製品|せいひん}を{輸出|ゆしゅつ}します。{自動車|じどうしゃ}や{機械|きかい}が{代表|だいひょう}です。{船|ふね}は{大|おお}きな{港|みなと}から{世界中|せかいじゅう}へ{航海|こうかい}します。{相手|あいて}の{国|くに}の{景気|けいき}が{悪|わる}くなると、{日本|にほん}の{工場|こうじょう}も{害|がい}を{受|う}けます。{世界|せかい}は{一|ひと}つの{織物|おりもの}のようです。
+I learned that Japan is a country that lives by trade. It imports raw materials and exports finished products. Cars and machinery are typical. Ships sail from the big ports all over the world. When business in a partner country turns bad, Japanese factories suffer too. The world is like a single woven cloth.
+妻
+A public lecture
+{大学|だいがく}の{公開|こうかい}{講義|こうぎ}に{行|い}きました。{講師|こうし}は{弁護士|べんごし}で、{題|だい}は「{罪|つみ}と{責任|せきにん}」です。{暴力|ぼうりょく}{事件|じけん}の{例|れい}を{示|しめ}しながら、{法|ほう}がどのように{人|ひと}を{守|まも}るかを{説明|せつめい}しました。{質問|しつもん}の{時間|じかん}に、{主婦|しゅふ}の{方|かた}が「{許|ゆる}すとは{何|なに}ですか。」と{聞|き}きました。{講師|こうし}はしばらく{考|かんが}えて{答|こた}えました。{知識|ちしき}より{深|ふか}い{物|もの}を{得|え}ました。
+I went to a public lecture at the university. The speaker was a lawyer, and the title was "Crime and responsibility". Using cases of violence as examples, he explained how the law protects people. In question time a housewife asked, "What does it mean to forgive?" The speaker thought for a while before answering. I came away with something deeper than knowledge.
+妻
+The clock repairer
+{父|ちち}の{古|ふる}い{時計|とけい}がこわれました。{修理|しゅうり}の{店|みせ}に{持|も}って{行|い}くと、{技術者|ぎじゅつしゃ}は「{製造|せいぞう}から{五十年|ごじゅうねん}。{部品|ぶひん}がもうありません。」と{言|い}いました。でも{一週間後|いっしゅうかんご}、「{同|おな}じ{型|かた}の{部品|ぶひん}を{自分|じぶん}で{作|つく}りました。」と{電話|でんわ}がありました。{費用|ひよう}は{予想|よそう}の{半額|はんがく}でした。{職人|しょくにん}の{技|わざ}と{心|こころ}に{感動|かんどう}しました。{時計|とけい}は{再|ふたた}び{動|うご}いています。
+My father's old clock broke. When I took it to a repair shop, the technician said, "Fifty years since it was made. The parts no longer exist." But a week later he phoned: "I made a part of the same type myself." It cost half what I expected. I was moved by the craftsman's skill and heart. The clock is running again.
+妻
+Work and life
+{以前|いぜん}は{残業|ざんぎょう}が{多|おお}く、{家|いえ}にいる{時間|じかん}は{限|かぎ}られていました。{妻|つま}に「{健康|けんこう}を{失|うしな}ったら{意味|いみ}がない。」と{言|い}われました。{今|いま}は{適度|てきど}に{休|やす}みを{取|と}ります。{週|しゅう}に{一度|いちど}は{夫婦|ふうふ}で{河原|かわら}を{散歩|さんぽ}します。{給料|きゅうりょう}は{少|すこ}し{減|へ}りましたが、{得|え}た{物|もの}の{方|ほう}が{大|おお}きいです。{逆|ぎゃく}に{仕事|しごと}の{質|しつ}も{良|よ}くなりました。
+I used to do a lot of overtime, and my time at home was limited. My wife told me, "If you lose your health, there's no point." Now I take a reasonable amount of time off. Once a week my wife and I walk along the riverbank. My pay went down a little, but what I gained is greater. If anything, the quality of my work has improved.
+往
+Under the cherry tree
+{祖父|そふ}の{墓|はか}は{桜|さくら}の{木|き}の{下|した}にあります。{毎年|まいとし}{春|はる}、{家族|かぞく}で{墓|はか}まいりに{行|い}きます。{枝|えだ}いっぱいに{花|はな}が{開|ひら}いて、{風|かぜ}がふくと{花|はな}びらが{墓石|はかいし}に{落|お}ちます。{祖父|そふ}は{畑|はたけ}を{耕|たがや}し、{豊|ゆた}かな{土|つち}を{残|のこ}しました。{祖母|そぼ}は「{感謝|かんしゃ}の{気持|きも}ちをわすれないで。」と{言|い}います。{桜|さくら}を{見|み}ると、{祖父|そふ}の{笑顔|えがお}を{思|おも}い{出|だ}します。
+My grandfather's grave is under a cherry tree. Every spring the family goes to visit it. The branches are full of blossom, and when the wind blows, petals fall on the gravestone. My grandfather tilled the fields and left rich soil behind. My grandmother says, "Don't forget to be grateful." When I see cherry blossom, I remember his smile.
+往
+Getting ready for a disaster
+{災害|さいがい}に{備|そな}えて、{家族|かぞく}で{話|はな}し{合|あ}いました。{水|みず}と{食料|しょくりょう}を{三日分|みっかぶん}{用意|ようい}して、{燃料|ねんりょう}も{確|たし}かめました。{停電|ていでん}の{時|とき}は{仮|かり}の{明|あ}かりを{使|つか}います。{集|あつ}まる{場所|ばしょ}は{近所|きんじょ}の{小学校|しょうがっこう}の{校舎|こうしゃ}です。{過去|かこ}の{記録|きろく}を{調|しら}べると、この{辺|あた}りは{水害|すいがい}が{多|おお}いそうです。{備|そな}えは{迷|まよ}いを{減|へ}らします。
+We talked as a family about preparing for a disaster. We laid in three days of water and food and checked the fuel too. In a power cut we will use temporary lights. Our meeting point is the local primary school building. Looking at past records, this area has had many floods. Being prepared reduces hesitation.
+往
+The saving habit
+{貯金|ちょきん}の{習慣|しゅうかん}を{身|み}に{付|つ}けました。{毎月|まいつき}、{給料|きゅうりょう}の{一定|いってい}の{額|がく}を{別|べつ}にします。{最初|さいしょ}は{苦|くる}しかったですが、{慣|な}れると{楽|らく}になりました。{雑費|ざっぴ}を{記録|きろく}すると、{損|そん}な{買|か}い{物|もの}が{多|おお}い{事|こと}に{気付|きづ}きます。{夢|ゆめ}は{小|ちい}さな{家|いえ}を{築|きず}く{事|こと}です。{貧|まず}しい{時代|じだい}を{経験|けいけん}した{祖母|そぼ}の{教|おし}えが、{今|いま}になって{分|わ}かります。
+I have acquired the habit of saving. Every month I set aside a fixed amount of my pay. It was hard at first, but it became easy once I was used to it. When I record my sundry expenses, I notice how many wasteful purchases there are. My dream is to build a small house. I now understand what my grandmother, who lived through poor times, taught me.
+往
+A strange dream
+{夢|ゆめ}の{中|なか}で{道|みち}に{迷|まよ}いました。{似|に}たような{家|いえ}が{続|つづ}く{街|まち}です。{布|ぬの}を{売|う}る{店|みせ}、{銅像|どうぞう}のある{広場|ひろば}、{古|ふる}い{仏像|ぶつぞう}の{堂|どう}。{往復|おうふく}しても{出口|でぐち}がありません。{眼鏡|めがね}の{老人|ろうじん}が{現|あらわ}れて、「{急|いそ}がなければ{着|つ}くよ。」と{言|い}いました。{目|め}が{覚|さ}めると、{朝|あさ}の{光|ひかり}が{部屋|へや}に{入|はい}っていました。{不思議|ふしぎ}な{夢|ゆめ}でした。
+In a dream I lost my way. It was a town of houses that all looked alike. A shop selling cloth, a square with a bronze statue, a hall with an old Buddha. I went back and forth and found no way out. An old man in glasses appeared and said, "If you don't hurry, you'll get there." When I woke, morning light was coming into the room. It was a strange dream.
+往
+The school rabbits
+{学校|がっこう}でうさぎを{飼|か}っています。{飼育|しいく}{委員|いいん}は{毎朝|まいあさ}{小屋|こや}を{清潔|せいけつ}にして、{水|みず}と{野菜|やさい}をやります。{興味|きょうみ}を{持|も}つ{低学年|ていがくねん}の{子|こ}に{世話|せわ}の{仕方|しかた}を{教|おし}えます。{冬|ふゆ}は{綿|わた}の{布|ぬの}で{囲|かこ}んで{温|あたた}めます。{先月|せんげつ}、{一|いっ}ぴきが{病気|びょうき}になり、みんなで{救|すく}おうとしました。{命|いのち}を{守|まも}る{責任|せきにん}を{学|まな}んでいます。
+We keep rabbits at school. Every morning the animal-care monitors clean the hutch and give them water and vegetables. They teach interested younger pupils how to look after them. In winter they wrap the hutch in cotton cloth to keep it warm. Last month one fell ill, and everyone tried to save it. We are learning the responsibility of protecting a life.
+往
+A local history book
+{地元|じもと}の{歴史|れきし}をまとめた{本|ほん}が{出版|しゅっぱん}されました。{編集|へんしゅう}したのは{元|もと}{教師|きょうし}の{団体|だんたい}です。{二十年|にじゅうねん}の{調査|ちょうさ}の{結果|けっか}で、{写真|しゃしん}や{地図|ちず}も{豊富|ほうふ}です。{序文|じょぶん}には「{永久|えいきゅう}に{残|のこ}したい{記録|きろく}」とあります。{初版|しょはん}は{三百|さんびゃく}さつだけです。{賛成|さんせい}する{市民|しみん}の{寄付|きふ}で{費用|ひよう}が{集|あつ}まりました。わたしも{一|いっ}さつ{買|か}って、{祖父|そふ}に{送|おく}りました。
+A book gathering our local history has been published. It was edited by a group of former teachers. It is the result of twenty years of research, rich in photographs and maps. The preface says, "A record we want to keep for ever." The first edition is only three hundred copies. The cost was raised through donations from supportive citizens. I bought a copy too and sent it to my grandfather.
+往
+The Buddha in the hall
+{京都|きょうと}の{寺|てら}で{仏像|ぶつぞう}を{見|み}ました。{千年|せんねん}{以上|いじょう}{前|まえ}に{造|つく}られた{物|もの}です。{堂|どう}の{中|なか}は{暗|くら}く、{香|こう}の{香|かお}りが{混|ま}じっています。{像|ぞう}は{静|しず}かに{下|した}を{見|み}ています。{雑念|ざつねん}が{消|き}えて、{心|こころ}が{清潔|せいけつ}になるようでした。{観光客|かんこうきゃく}も{声|こえ}を{低|ひく}くしています。{永|なが}い{時間|じかん}が{一|ひと}つの{部屋|へや}に{積|つ}もっていました。
+I saw a Buddhist statue at a temple in Kyoto. It was made more than a thousand years ago. Inside the hall it is dark, and the scent of incense hangs in the air. The statue gazes quietly downward. Idle thoughts faded, and my mind seemed to come clean. Even the tourists keep their voices low. Long ages had gathered in that one room.
+往
+The book I lent
+{友人|ゆうじん}に{本|ほん}を{貸|か}しました。{一年|いちねん}{過|す}ぎても{返|かえ}って{来|き}ません。{聞|き}くのは{失礼|しつれい}かと{迷|まよ}いました。{勇気|ゆうき}を{出|だ}して{聞|き}くと、{友人|ゆうじん}は「ごめん！{感想|かんそう}を{書|か}いてから{返|かえ}そうと{思|おも}って。」と{謝|あやま}りました。{本|ほん}には{紙|かみ}が{三|さん}まい{入|はい}っていました。{厚|あつ}い{感想文|かんそうぶん}です。{喜|よろこ}んで{読|よ}みました。{貸|か}した{物|もの}は{豊|ゆた}かになって{帰|かえ}って{来|く}る{事|こと}もあります。
+I lent a friend a book. A year passed and it did not come back. I hesitated, wondering if asking would be rude. When I plucked up the courage to ask, my friend apologised: "Sorry! I meant to write down my thoughts before returning it." There were three sheets of paper inside the book. A substantial review. I read it with pleasure. Sometimes what you lend comes back richer.
+就
+My dream of making films
+{私|わたし}の{将来|しょうらい}の{夢|ゆめ}は{映画|えいが}を{作|つく}る{事|こと}です。{若|わか}い{時|とき}に{見|み}た{一本|いっぽん}の{映画|えいが}が{人生|じんせい}を{変|か}えました。{専門|せんもん}の{学校|がっこう}に{通|かよ}い、{今|いま}は{小|ちい}さな{会社|かいしゃ}に{就職|しゅうしょく}しています。{収入|しゅうにゅう}は{少|すく}なく、{仕事|しごと}は{厳|きび}しいです。{批判|ひはん}される{事|こと}も{多|おお}いです。それでも、{自分|じぶん}の{作品|さくひん}が{映|うつ}る{日|ひ}を{疑|うたが}いません。
+My dream for the future is to make films. One film I saw when I was young changed my life. I went to a specialist school and now work at a small company. The income is low and the work is tough. I am often criticised. Even so, I do not doubt that the day will come when my own work is on screen.
+就
+Visiting my grandparents
+{夏|なつ}、{祖父母|そふぼ}の{家|いえ}を{訪|たず}ねました。{自宅|じたく}から{電車|でんしゃ}で{四時間|よじかん}、{山|やま}に{段々畑|だんだんばたけ}が{並|なら}ぶ{地域|ちいき}です。{祖父|そふ}は{蔵|くら}から{古|ふる}い{写真|しゃしん}を{出|だ}して、{若|わか}い{時|とき}の{姿|すがた}を{見|み}せてくれました。{亡|な}くなった{兄弟|きょうだい}の{話|はなし}も{聞|き}きました。{夕方|ゆうがた}、{雨|あめ}が{降|ふ}って、{屋根|やね}の{音|おと}が{激|はげ}しくなりました。{異|こと}なる{時間|じかん}が{流|なが}れている{場所|ばしょ}です。
+In summer I visited my grandparents' house. It is four hours by train from my home, in a region of terraced fields lining the mountains. My grandfather took old photographs out of the storehouse and showed me how he looked when young. I also heard about his brothers who have died. In the evening it rained, and the sound on the roof grew fierce. It is a place where a different time flows.
+就
+A class debate
+クラスで{討論|とうろん}をしました。{議題|ぎだい}は「{制服|せいふく}は{必要|ひつよう}か」です。{賛成|さんせい}の{側|がわ}は「{経済的|けいざいてき}で、{差|さ}が{見|み}えない。」と{主張|しゅちょう}しました。{反対|はんたい}の{側|がわ}は「{個性|こせい}を{表|あらわ}す{権利|けんり}がある。」と{反論|はんろん}します。{私|わたし}は{司会|しかい}を{担当|たんとう}しました。{異|こと}なる{意見|いけん}を{否定|ひてい}しないで{聞|き}く{事|こと}は{難|むずか}しいです。{結論|けつろん}は{出|で}ませんでしたが、{視野|しや}が{広|ひろ}がりました。
+We held a debate in class. The topic was "Are school uniforms necessary?" The side in favour argued, "They are economical, and differences don't show." The side against countered, "We have a right to express our individuality." I was in charge of chairing. Listening to differing opinions without dismissing them is hard. We reached no conclusion, but my outlook widened.
+就
+The road safety talk
+{警察|けいさつ}の{人|ひと}が{学校|がっこう}に{来|き}て、{交通|こうつう}{安全|あんぜん}の{話|はなし}をしました。「{危険|きけん}な{場所|ばしょ}は{自宅|じたく}の{近|ちか}くに{多|おお}い。」そうです。{映像|えいぞう}で{事故|じこ}の{例|れい}を{見|み}ました。{並|なら}んで{歩|ある}く{時|とき}、{自転車|じてんしゃ}で{坂|さか}を{降|お}りる{時|とき}、{特|とく}に{注意|ちゅうい}が{必要|ひつよう}です。{規則|きそく}に{従|したが}うだけでなく、{周囲|しゅうい}を{見|み}る{習慣|しゅうかん}が{命|いのち}を{守|まも}ります。
+A police officer came to school and talked about road safety. Apparently "most dangerous places are near your own home". We watched examples of accidents on video. Particular care is needed when walking side by side and when cycling down a slope. Not just following the rules but the habit of looking around you protects your life.
+就
+My father retires
+{父|ちち}が{来月|らいげつ}{退職|たいしょく}します。{三十八年間|さんじゅうはちねんかん}、{同|おな}じ{会社|かいしゃ}に{通|かよ}いました。{若|わか}い{社員|しゃいん}を{育|そだ}てる{役割|やくわり}を{担|にな}い、{厳|きび}しいが{優|やさ}しい{人|ひと}だと{言|い}われていたそうです。{収入|しゅうにゅう}は{減|へ}りますが、{時間|じかん}は{増|ふ}えます。{私|わたし}たち{家族|かぞく}は{感謝|かんしゃ}の{会|かい}を{準備|じゅんび}しています。{父|ちち}の{存在|そんざい}の{大|おお}きさを{改|あらた}めて{感|かん}じます。
+My father retires next month. For thirty-eight years he went to the same company. He took on the role of bringing up young staff, and was said to be strict but kind. His income will fall, but his time will grow. We, his family, are preparing a gathering to thank him. I feel afresh how large his presence is.
+就
+The broken ticket machine
+{駅|えき}で{乗車券|じょうしゃけん}を{買|か}おうとしたら、{機械|きかい}が{動|うご}きません。{係|かかり}の{人|ひと}を{呼|よ}ぶと、{若|わか}い{駅員|えきいん}が{来|き}て{対処|たいしょ}してくれました。「すみません。{次|つぎ}の{電車|でんしゃ}の{座席|ざせき}を{用意|ようい}します。」{優|やさ}しい{対応|たいおう}に{安心|あんしん}しました。{電車|でんしゃ}は{十分|じゅっぷん}おくれましたが、{気分|きぶん}は{悪|わる}くありません。{人|ひと}の{姿勢|しせい}が{場面|ばめん}を{変|か}えると{感|かん}じました。
+When I tried to buy a ticket at the station, the machine would not work. I called for staff, and a young station worker came and dealt with it. "I'm sorry. I'll arrange a seat on the next train for you." His kind handling put me at ease. The train was ten minutes late, but I was not in a bad mood. I felt that a person's attitude changes the scene.
+就
+The painter's last works
+{美術館|びじゅつかん}の{特別|とくべつ}な{展示|てんじ}を{訪|おとず}れました。{亡|な}くなった{画家|がか}の{遺作|いさく}です。{若|わか}い{時|とき}の{激|はげ}しい{色|いろ}と、{最後|さいご}の{静|しず}かな{色|いろ}の{差|さ}に{心|こころ}を{動|うご}かされました。{専門家|せんもんか}の{解説|かいせつ}によると、{視力|しりょく}を{失|うしな}った{後|あと}も、{心|こころ}の{中|なか}の{景色|けしき}をかき{続|つづ}けたそうです。{作品|さくひん}の{価値|かち}は{値段|ねだん}では{決|き}まりません。{一|いち}まいの{絵|え}の{前|まえ}に{三十分|さんじゅっぷん}{座|すわ}っていました。
+I visited a special exhibition at the art museum. It showed the last works of a painter who has died. I was moved by the gap between the fierce colours of his youth and the quiet colours at the end. According to the expert's commentary, even after losing his sight he went on painting the landscapes in his mind. The value of a work is not decided by its price. I sat in front of one painting for thirty minutes.
+操
+My sister the nurse
+{姉|あね}は{看護師|かんごし}として{病院|びょういん}に{勤|つと}めています。{夜|よる}の{勤務|きんむ}もあり、{生活|せいかつ}は{不規則|ふきそく}です。{傷|きず}の{痛|いた}みでねむれない{人|ひと}の{背中|せなか}をさすり、{困|こま}っている{家族|かぞく}の{話|はなし}を{聞|き}きます。「{簡単|かんたん}な{仕事|しごと}ではないけれど、{誕生|たんじょう}にも{立|た}ち{会|あ}える{貴重|きちょう}な{仕事|しごと}。」と{姉|あね}は{言|い}います。つかれて{帰|かえ}っても、{次|つぎ}の{日|ひ}は{笑顔|えがお}で{出|で}かけます。
+My older sister works at a hospital as a nurse. She has night shifts too, and her life is irregular. She rubs the backs of people who cannot sleep for the pain of their wounds, and listens to families in distress. "It isn't an easy job, but it's a precious one where you get to be present at births too," she says. Even when she comes home tired, the next day she sets off with a smile.
+操
+Books about space
+{子|こ}どもの{時|とき}、{宇宙|うちゅう}の{本|ほん}に{夢中|むちゅう}でした。{星|ほし}の{誕生|たんじょう}、{光|ひかり}の{速|はや}さ、{暗|くら}い{空間|くうかん}の{秘密|ひみつ}。{著者|ちょしゃ}は「{宇宙|うちゅう}を{探|さぐ}る{事|こと}は、{我々|われわれ}の{源|みなもと}を{探|さが}す{事|こと}だ。」と{書|か}いていました。{今|いま}も{雑誌|ざっし}で{新|あたら}しい{発見|はっけん}を{読|よ}みます。{簡単|かんたん}に{答|こた}えの{出|で}ない{問|と}いが、{人|ひと}を{小|ちい}さく、そして{大|おお}きくします。
+As a child I was absorbed in books about space. The birth of stars, the speed of light, the secrets of dark space. The author wrote, "To explore the universe is to search for our own source." Even now I read about new discoveries in magazines. Questions with no easy answer make people small, and also large.
+操
+At the post office
+{郵便局|ゆうびんきょく}に{荷物|にもつ}を{出|だ}しに{行|い}きました。{届|とど}け{先|さき}は{海外|かいがい}に{暮|く}らす{友人|ゆうじん}です。{用紙|ようし}を{三枚|さんまい}{書|か}いて、{中|なか}の{物|もの}を{申告|しんこく}します。{料金|りょうきん}は{重|おも}さで{決|き}まり、{五千円|ごせんえん}を{納|おさ}めました。{係|かかり}の{人|ひと}は「{十日|とおか}ほどで{届|とど}きます。」と{言|い}いました。{手紙|てがみ}も{一枚|いちまい}{入|い}れました。{届|とど}くまでの{時間|じかん}も{気持|きも}ちの{一部|いちぶ}だと{思|おも}います。
+I went to the post office to send a parcel. It is going to a friend who lives overseas. I filled in three forms and declared the contents. The charge depends on weight, and I paid five thousand yen. The clerk said, "It will arrive in about ten days." I put in a one-page letter too. I think the time it takes to arrive is part of the feeling.
+操
+The concert
+{市|し}の{楽団|がくだん}の{演奏会|えんそうかい}に{行|い}きました。{指揮者|しきしゃ}が{合図|あいず}をすると、{会場|かいじょう}は{静|しず}かになりました。{最初|さいしょ}の{曲|きょく}は{激|はげ}しく、{次|つぎ}は{静|しず}かで{美|うつく}しい{曲|きょく}でした。バイオリンの{独奏|どくそう}が{心|こころ}に{染|し}みます。{幕|まく}が{閉|し}まっても、{客|きゃく}は{長|なが}く{手|て}をたたいていました。{音楽|おんがく}は{訳|やく}す{必要|ひつよう}のない{言葉|ことば}です。
+I went to a concert by the city orchestra. When the conductor gave the signal, the hall fell silent. The first piece was fierce, the next quiet and beautiful. The violin solo sank into my heart. Even after the curtain closed, the audience clapped for a long time. Music is a language that needs no translation.
+操
+Living alone
+{一人暮|ひとりぐ}らしを{始|はじ}めて{一年|いちねん}です。{家賃|やちん}は{収入|しゅうにゅう}の{三割|さんわり}で、{銭湯|せんとう}の{裏|うら}の{古|ふる}いアパートです。{最初|さいしょ}は{料理|りょうり}に{困|こま}りましたが、{今|いま}は{簡単|かんたん}な{物|もの}なら{作|つく}れます。{欲|ほ}しい{物|もの}を{全部|ぜんぶ}は{買|か}えませんが、{貯金|ちょきん}も{少|すこ}しずつ{増|ふ}えています。{夜|よる}、{部屋|へや}が{静|しず}かすぎると{感|かん}じる{日|ひ}もあります。それでも{自分|じぶん}で{暮|く}らしを{創|つく}る{喜|よろこ}びは{貴重|きちょう}です。
+It has been a year since I started living alone. The rent is thirty per cent of my income, for an old flat behind a public bath. At first cooking was a struggle, but now I can make simple things. I can't buy everything I want, but my savings are growing little by little. Some nights the room feels too quiet. Even so, the joy of making a life for myself is precious.
+操
+My friend the interpreter
+{友人|ゆうじん}は{通訳|つうやく}の{仕事|しごと}をしています。{会議|かいぎ}で{話|はな}す{人|ひと}の{言葉|ことば}を{同時|どうじ}に{訳|やく}します。{専門|せんもん}{用語|ようご}を{暗記|あんき}し、{背景|はいけい}を{調|しら}べる{準備|じゅんび}に{何日|なんにち}もかかるそうです。「{単語|たんご}を{移|うつ}すのではなく、{意図|いと}を{届|とど}ける。」が{信条|しんじょう}です。{脳|のう}は{激|はげ}しくつかれます。それでも、{人|ひと}と{人|ひと}の{間|あいだ}の{障害|しょうがい}を{除|のぞ}く{仕事|しごと}に{喜|よろこ}びを{感|かん}じると{言|い}います。
+A friend of mine works as an interpreter. She translates speakers' words at conferences as they speak. Memorising the technical terms and researching the background takes days of preparation, she says. Her creed is "not to move words, but to deliver the intent". It exhausts the brain. Even so, she says she finds joy in work that removes the barriers between people.
+操
+Forty years married
+{両親|りょうしん}が{夫婦|ふうふ}になって{四十年|よんじゅうねん}を{祝|いわ}いました。{兄弟|きょうだい}で{相談|そうだん}して、{旅行|りょこう}をプレゼントしました。{父|ちち}は「{親孝行|おやこうこう}な{子|こ}を{持|も}った。」と{照|て}れていました。{母|はは}は{若|わか}い{時|とき}の{秘密|ひみつ}の{話|はなし}を{初|はじ}めてしてくれました。{困難|こんなん}な{時期|じき}も{二人|ふたり}で{乗|の}りこえた{事|こと}。{至|いた}らない{点|てん}を{許|ゆる}し{合|あ}った{事|こと}。{夫婦|ふうふ}の{歴史|れきし}は{一|ひと}つの{物語|ものがたり}です。
+We celebrated my parents' fortieth wedding anniversary. My siblings and I talked it over and gave them a trip. My father said bashfully, "I've got dutiful children." My mother told us, for the first time, a secret from her youth. How the two of them got through the hard times together. How they forgave each other's shortcomings. A couple's history is a story.
+垂
+Going back to my home town
+{久|ひさ}しぶりに{故郷|こきょう}に{帰|かえ}りました。{駅|えき}を{降|お}りると、{潮|しお}の{香|かお}りがします。{幼|おさな}い{時|とき}に{遊|あそ}んだ{砂|すな}の{海岸|かいがん}は、{少|すこ}し{縮|ちぢ}んだように{見|み}えました。{泉|いずみ}の{水|みず}は{昔|むかし}と{同|おな}じ{冷|つめ}たさです。{恩師|おんし}を{訪|たず}ねると、{机|つくえ}の{上|うえ}に{私|わたし}たちの{卒業|そつぎょう}{写真|しゃしん}がありました。「{忘|わす}れた{事|こと}はないよ。」と{先生|せんせい}は{言|い}いました。{胸|むね}が{熱|あつ}くなりました。
+I went back to my home town after a long time. Stepping off the train, I smell the sea. The sandy shore where I played as a small child seemed to have shrunk a little. The spring water is as cold as ever. When I visited my old teacher, our graduation photograph was on his desk. "I have never forgotten," he said. My chest grew warm.
+垂
+The year-end clean
+{年末|ねんまつ}に{大|おお}そうじをしました。{窓|まど}を{洗|あら}い、{机|つくえ}の{裏|うら}までほこりを{取|と}ります。{不要|ふよう}な{物|もの}を{捨|す}てるのは{難|むずか}しいです。{幼|おさな}い{時|とき}の{絵|え}、{古|ふる}い{手紙|てがみ}、{一冊|いっさつ}{一冊|いっさつ}の{日記|にっき}。{宝|たから}か、ごみか。{母|はは}は「{迷|まよ}ったら{一年|いちねん}{預|あず}かる{箱|はこ}に。」と{言|い}います。{夕方|ゆうがた}、{部屋|へや}は{広|ひろ}くなりました。{温|あたた}かい{紅茶|こうちゃ}を{飲|の}んで、{一年|いちねん}を{閉|と}じます。
+At the end of the year we did the big clean. I washed the windows and dusted even behind the desk. Throwing away things I don't need is hard. Drawings from when I was small, old letters, diary after diary. Treasure or rubbish? My mother says, "If in doubt, put it in the box we keep for a year." By evening the room was bigger. I drink warm black tea and close the year.
+垂
+Joining a haiku group
+{俳句|はいく}の{会|かい}に{入|はい}りました。{十七|じゅうしち}の{音|おん}で{季節|きせつ}を{表|あらわ}します。{先生|せんせい}は「{言|い}わない{事|こと}が{大切|たいせつ}。{砂糖|さとう}を{入|い}れすぎた{茶|ちゃ}のようにしないで。」と{教|おし}えます。{私|わたし}の{最初|さいしょ}の{句|く}は、{窓|まど}の{外|そと}に{干|ほ}した{布|ぬの}と{春|はる}の{風|かぜ}の{句|く}です。{誤|あやま}りを{直|なお}してもらい、{少|すこ}し{良|よ}くなりました。{短|みじか}い{詩|し}に{宇宙|うちゅう}が{入|はい}ると{知|し}りました。{毎晩|まいばん}、{一句|いっく}{作|つく}っています。
+I joined a haiku group. You express a season in seventeen sounds. The teacher says, "What you leave unsaid matters. Don't make it like tea with too much sugar." My first haiku was about cloth hung to dry outside the window and the spring wind. My mistakes were corrected and it got a little better. I learned that a short poem can hold the universe. Every evening I write one.
+垂
+How the body works
+{体|からだ}の{不思議|ふしぎ}について{習|なら}いました。{肺|はい}は{空気|くうき}を{吸|す}い、{胃|い}と{腸|ちょう}は{食|た}べ{物|もの}を{消化|しょうか}します。{骨|ほね}は{体|からだ}を{支|ささ}え、{筋肉|きんにく}は{縦|たて}にも{横|よこ}にも{動|うご}かします。{舌|した}は{味|あじ}を{感|かん}じ、{脳|のう}は{全体|ぜんたい}に{命令|めいれい}を{出|だ}します。{一|ひと}つ{一|ひと}つの{臓器|ぞうき}が{誠実|せいじつ}に{働|はたら}いて、{私|わたし}たちは{生|い}きています。{自分|じぶん}の{体|からだ}を{敬|うやま}う{気持|きも}ちになりました。
+We learned about the wonders of the body. The lungs take in air, and the stomach and intestines digest food. The bones hold the body up, and the muscles move it up and down and side to side. The tongue senses taste, and the brain sends orders to the whole. Each organ works faithfully, and so we live. I came to feel respect for my own body.
+垂
+The silk village
+{祖母|そぼ}の{村|むら}は{昔|むかし}、{蚕|かいこ}を{飼|か}って{絹|きぬ}を{作|つく}っていました。{葉|は}を{食|た}べる{音|おと}が{雨|あめ}のように{聞|き}こえたそうです。{糸|いと}を{垂|た}らして{干|ほ}し、{紅色|べにいろ}に{染|そ}めます。{一枚|いちまい}の{布|ぬの}に{何千|なんぜん}もの{命|いのち}が{入|はい}っていると{祖母|そぼ}は{言|い}います。{今|いま}、{工場|こうじょう}は{閉|と}じましたが、{技術|ぎじゅつ}を{伝|つた}える{班|はん}が{若者|わかもの}に{教|おし}えています。{尊|とうと}い{仕事|しごと}を{宝|たから}として{残|のこ}したいです。
+Long ago my grandmother's village raised silkworms and made silk. The sound of them eating leaves was like rain, she says. The thread is hung to dry and dyed crimson. My grandmother says thousands of lives go into one piece of cloth. The factory is closed now, but a group that passes on the craft is teaching young people. I want this precious work to be kept as a treasure.
+垂
+Sunrise from the summit
+{山|やま}の{頂上|ちょうじょう}で{朝|あさ}を{待|ま}ちました。{晩|ばん}のうちに{登|のぼ}り、{暖|あたた}かい{服|ふく}を{着|き}て{座|すわ}ります。{東|ひがし}の{空|そら}が{紅|くれない}に{染|そ}まり、{雲|くも}の{穴|あな}から{光|ひかり}の{棒|ぼう}が{降|お}りて{来|き}ました。だれも{話|はな}しません。{太陽|たいよう}が{姿|すがた}を{現|あらわ}すと、{自然|しぜん}に{手|て}を{合|あ}わせて{拝|おが}みました。{日々|ひび}の{小|ちい}さな{不満|ふまん}が{蒸発|じょうはつ}していきました。{一生|いっしょう}の{宝|たから}になる{朝|あさ}でした。
+I waited for morning on the summit. I climbed during the evening, put on warm clothes and sat down. The eastern sky was dyed crimson, and shafts of light came down through holes in the clouds. Nobody spoke. When the sun showed itself, I found myself putting my hands together in prayer. The small discontents of daily life evaporated. It was a morning to treasure for life.
